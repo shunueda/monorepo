@@ -6,18 +6,6 @@
       lib,
       ...
     }:
-    let
-      # Suppress annoying `xcrun` popups
-      stubDeveloperDir = "${pkgs.linkFarm "stub-developer-dir" [
-        {
-          name = "usr/bin/xcrun";
-          path = pkgs.writeShellScript "stub-xcrun" ''
-            >&2 echo "$1: command not found"
-            exit 127
-          '';
-        }
-      ]}";
-    in
     {
       imports = [
         inputs.home-manager.darwinModules.home-manager
@@ -71,12 +59,6 @@
       };
       environment = {
         shells = [ pkgs.bash ];
-        variables = {
-          DEVELOPER_DIR = stubDeveloperDir;
-        };
-      };
-      launchd.user.envVariables = {
-        DEVELOPER_DIR = stubDeveloperDir;
       };
       programs = {
         bash.enable = true;
