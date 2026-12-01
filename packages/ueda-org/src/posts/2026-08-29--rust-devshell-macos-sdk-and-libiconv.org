@@ -15,7 +15,7 @@ When I develop something, I want a devshell that needs nothing but Nix: no Xcode
         # ...
       ];
 
-    env = lib.optionals pkgs.stdenv.isDarwin [
+    env = lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
       # Without Xcode, clang can't find the macOS SDK, so get it from nixpkgs
       {
         name = "SDKROOT";
