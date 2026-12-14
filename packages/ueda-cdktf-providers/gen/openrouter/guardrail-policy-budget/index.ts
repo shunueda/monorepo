@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,53 +10,59 @@ export interface GuardrailPolicyBudgetConfig extends cdktf.TerraformMetaArgument
   /**
   * API key hashes
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#api_key_hashes GuardrailPolicyBudget#api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#api_key_hashes GuardrailPolicyBudget#api_key_hashes}
   */
   readonly apiKeyHashes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#config GuardrailPolicyBudget#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#config GuardrailPolicyBudget#config}
   */
   readonly config: GuardrailPolicyBudgetConfigA;
   /**
   * Make this the workspace default for its policy type. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#is_workspace_default GuardrailPolicyBudget#is_workspace_default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#is_workspace_default GuardrailPolicyBudget#is_workspace_default}
   */
   readonly isWorkspaceDefault?: boolean | cdktf.IResolvable;
   /**
   * Organization member user IDs
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#member_ids GuardrailPolicyBudget#member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#member_ids GuardrailPolicyBudget#member_ids}
   */
   readonly memberIds?: string[];
   /**
+  * When creating a new workspace default, also move the replaced default policy's explicit member and API key assignments onto this policy. Defaults to `false`. Requires replacement if changed.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#move_existing_assignments GuardrailPolicyBudget#move_existing_assignments}
+  */
+  readonly moveExistingAssignments?: boolean | cdktf.IResolvable;
+  /**
   * Policy name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#name GuardrailPolicyBudget#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#name GuardrailPolicyBudget#name}
   */
   readonly name: string;
   /**
   * API keys that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#opted_out_api_key_hashes GuardrailPolicyBudget#opted_out_api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#opted_out_api_key_hashes GuardrailPolicyBudget#opted_out_api_key_hashes}
   */
   readonly optedOutApiKeyHashes?: string[];
   /**
   * Members that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#opted_out_member_ids GuardrailPolicyBudget#opted_out_member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#opted_out_member_ids GuardrailPolicyBudget#opted_out_member_ids}
   */
   readonly optedOutMemberIds?: string[];
   /**
   * must be "budget"; Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#policy_type GuardrailPolicyBudget#policy_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#policy_type GuardrailPolicyBudget#policy_type}
   */
   readonly policyType: string;
   /**
   * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#workspace_id GuardrailPolicyBudget#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#workspace_id GuardrailPolicyBudget#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -64,19 +70,19 @@ export interface GuardrailPolicyBudgetConfigA {
   /**
   * Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#include_byok_in_budgets GuardrailPolicyBudget#include_byok_in_budgets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#include_byok_in_budgets GuardrailPolicyBudget#include_byok_in_budgets}
   */
   readonly includeByokInBudgets: boolean | cdktf.IResolvable;
   /**
   * Spending limit in USD. Must be provided together with `reset_interval`: a request that sets only one of the two is rejected with a 400.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#limit_usd GuardrailPolicyBudget#limit_usd}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#limit_usd GuardrailPolicyBudget#limit_usd}
   */
   readonly limitUsd?: number;
   /**
   * Interval at which the limit resets (daily, weekly, monthly). must be one of ["daily", "weekly", "monthly"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#reset_interval GuardrailPolicyBudget#reset_interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#reset_interval GuardrailPolicyBudget#reset_interval}
   */
   readonly resetInterval?: string;
 }
@@ -225,7 +231,7 @@ export class GuardrailPolicyBudgetConfigAOutputReference extends cdktf.ComplexOb
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget openrouter_guardrail_policy_budget}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget openrouter_guardrail_policy_budget}
 */
 export class GuardrailPolicyBudget extends cdktf.TerraformResource {
 
@@ -241,7 +247,7 @@ export class GuardrailPolicyBudget extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a GuardrailPolicyBudget resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuardrailPolicyBudget to import
-  * @param importFromId The id of the existing GuardrailPolicyBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuardrailPolicyBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuardrailPolicyBudget to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -253,7 +259,7 @@ export class GuardrailPolicyBudget extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_budget openrouter_guardrail_policy_budget} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_budget openrouter_guardrail_policy_budget} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -264,7 +270,7 @@ export class GuardrailPolicyBudget extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_guardrail_policy_budget',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.280'
+        providerVersion: '0.3.418'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
@@ -278,6 +284,7 @@ export class GuardrailPolicyBudget extends cdktf.TerraformResource {
     this._config.internalValue = config.config;
     this._isWorkspaceDefault = config.isWorkspaceDefault;
     this._memberIds = config.memberIds;
+    this._moveExistingAssignments = config.moveExistingAssignments;
     this._name = config.name;
     this._optedOutApiKeyHashes = config.optedOutApiKeyHashes;
     this._optedOutMemberIds = config.optedOutMemberIds;
@@ -353,6 +360,22 @@ export class GuardrailPolicyBudget extends cdktf.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get memberIdsInput() {
     return this._memberIds;
+  }
+
+  // move_existing_assignments - computed: false, optional: true, required: false
+  private _moveExistingAssignments?: boolean | cdktf.IResolvable; 
+  public get moveExistingAssignments() {
+    return this.getBooleanAttribute('move_existing_assignments');
+  }
+  public set moveExistingAssignments(value: boolean | cdktf.IResolvable) {
+    this._moveExistingAssignments = value;
+  }
+  public resetMoveExistingAssignments() {
+    this._moveExistingAssignments = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get moveExistingAssignmentsInput() {
+    return this._moveExistingAssignments;
   }
 
   // name - computed: false, optional: false, required: true
@@ -464,6 +487,7 @@ export class GuardrailPolicyBudget extends cdktf.TerraformResource {
       config: guardrailPolicyBudgetConfigAToTerraform(this._config.internalValue),
       is_workspace_default: cdktf.booleanToTerraform(this._isWorkspaceDefault),
       member_ids: cdktf.listMapper(cdktf.stringToTerraform, false)(this._memberIds),
+      move_existing_assignments: cdktf.booleanToTerraform(this._moveExistingAssignments),
       name: cdktf.stringToTerraform(this._name),
       opted_out_api_key_hashes: cdktf.listMapper(cdktf.stringToTerraform, false)(this._optedOutApiKeyHashes),
       opted_out_member_ids: cdktf.listMapper(cdktf.stringToTerraform, false)(this._optedOutMemberIds),
@@ -497,6 +521,12 @@ export class GuardrailPolicyBudget extends cdktf.TerraformResource {
         isBlock: false,
         type: "list",
         storageClassType: "stringList",
+      },
+      move_existing_assignments: {
+        value: cdktf.booleanToHclTerraform(this._moveExistingAssignments),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
       },
       name: {
         value: cdktf.stringToHclTerraform(this._name),

@@ -162,6 +162,11 @@
   :init (setq markdown-command "multimarkdown")
   :bind (:map markdown-mode-map ("C-c C-e" . markdown-do)))
 
+;; TODO: not in nixpkgs yet
+(use-package
+  janet-ts-mode
+  :vc (:url "https://github.com/sogaiu/janet-ts-mode" :rev "d08adfb4ed901e00f31ccce89a855b7459cbf173"))
+
 (use-package
   multiple-cursors
   :bind (("C->" . mc/mark-next-like-this) ("C-<" . mc/mark-previous-like-this)))
@@ -302,6 +307,7 @@
   (go-ts-mode . eglot-ensure)
   (neocaml-mode . eglot-ensure)
   (terraform-mode . eglot-ensure)
+  (janet-ts-mode . eglot-ensure)
   :config
   (add-to-list 'eglot-server-programs '(nix-ts-mode . ("nixd")))
   (add-to-list 'eglot-server-programs '(python-ts-mode . ("pylsp")))
@@ -309,6 +315,7 @@
   (add-to-list 'eglot-server-programs '(kotlin-ts-mode . ("kotlin-language-server")))
   (add-to-list 'eglot-server-programs '(neocaml-mode . ("ocamllsp")))
   (add-to-list 'eglot-server-programs '(terraform-mode . ("tofu-ls" "serve")))
+  (add-to-list 'eglot-server-programs '(janet-ts-mode . ("janet-lsp")))
 
   (defun ueda/rust-analyzer-contact (_interactive)
     (let*
@@ -353,6 +360,7 @@
   magit
   :config
   ;; https://github.com/magit/magit/issues/3723#issuecomment-634967479
+  (setq magit-diff-refine-hunk t)
   (transient-replace-suffix
     'magit-commit
     'magit-commit-autofixup

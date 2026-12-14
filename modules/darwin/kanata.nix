@@ -33,20 +33,20 @@ in
         '';
         serviceConfig.RunAtLoad = true;
       };
+      # `command` (unlike raw ProgramArguments) is wrapped in `wait4path /nix/store`,
+      # so these don't fail with "missing executable" at boot before /nix is mounted.
+      karabiner-vhid-daemon.command = lib.escapeShellArg "${driver}/Library/Application Support/org.pqrs/Karabiner-DriverKit-VirtualHIDDevice/Applications/Karabiner-VirtualHIDDevice-Daemon.app/Contents/MacOS/Karabiner-VirtualHIDDevice-Daemon";
       karabiner-vhid-daemon.serviceConfig = {
-        ProgramArguments = [
-          "${driver}/Library/Application Support/org.pqrs/Karabiner-DriverKit-VirtualHIDDevice/Applications/Karabiner-VirtualHIDDevice-Daemon.app/Contents/MacOS/Karabiner-VirtualHIDDevice-Daemon"
-        ];
         RunAtLoad = true;
         KeepAlive = true;
         ProcessType = "Interactive";
       };
+      kanata.command = lib.escapeShellArgs [
+        (lib.getExe cfg.package)
+        "--cfg"
+        "${pkgs.writeText "kanata.kbd" cfg.config}"
+      ];
       kanata.serviceConfig = {
-        ProgramArguments = [
-          (lib.getExe cfg.package)
-          "--cfg"
-          "${pkgs.writeText "kanata.kbd" cfg.config}"
-        ];
         RunAtLoad = true;
         KeepAlive = true;
         ProcessType = "Interactive";

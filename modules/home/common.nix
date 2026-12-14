@@ -170,6 +170,7 @@ in
               kotlin-ts-mode
               magit
               markdown-mode
+              mistty
               multiple-cursors
               neocaml
               nix-ts-mode
@@ -386,6 +387,7 @@ in
             coreutils
             findutils
             git-absorb
+            janet-lsp
             moreutils
             playerctl
             pngpaste

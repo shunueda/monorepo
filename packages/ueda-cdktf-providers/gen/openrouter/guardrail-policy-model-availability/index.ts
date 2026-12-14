@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,139 +10,153 @@ export interface GuardrailPolicyModelAvailabilityConfig extends cdktf.TerraformM
   /**
   * API key hashes
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#api_key_hashes GuardrailPolicyModelAvailability#api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#api_key_hashes GuardrailPolicyModelAvailability#api_key_hashes}
   */
   readonly apiKeyHashes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#config GuardrailPolicyModelAvailability#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#config GuardrailPolicyModelAvailability#config}
   */
   readonly config: GuardrailPolicyModelAvailabilityConfigA;
   /**
   * Make this the workspace default for its policy type. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#is_workspace_default GuardrailPolicyModelAvailability#is_workspace_default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#is_workspace_default GuardrailPolicyModelAvailability#is_workspace_default}
   */
   readonly isWorkspaceDefault?: boolean | cdktf.IResolvable;
   /**
   * Organization member user IDs
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#member_ids GuardrailPolicyModelAvailability#member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#member_ids GuardrailPolicyModelAvailability#member_ids}
   */
   readonly memberIds?: string[];
   /**
+  * When creating a new workspace default, also move the replaced default policy's explicit member and API key assignments onto this policy. Defaults to `false`. Requires replacement if changed.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#move_existing_assignments GuardrailPolicyModelAvailability#move_existing_assignments}
+  */
+  readonly moveExistingAssignments?: boolean | cdktf.IResolvable;
+  /**
   * Policy name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#name GuardrailPolicyModelAvailability#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#name GuardrailPolicyModelAvailability#name}
   */
   readonly name: string;
   /**
   * API keys that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#opted_out_api_key_hashes GuardrailPolicyModelAvailability#opted_out_api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#opted_out_api_key_hashes GuardrailPolicyModelAvailability#opted_out_api_key_hashes}
   */
   readonly optedOutApiKeyHashes?: string[];
   /**
   * Members that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#opted_out_member_ids GuardrailPolicyModelAvailability#opted_out_member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#opted_out_member_ids GuardrailPolicyModelAvailability#opted_out_member_ids}
   */
   readonly optedOutMemberIds?: string[];
   /**
   * must be "model_availability"; Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#policy_type GuardrailPolicyModelAvailability#policy_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#policy_type GuardrailPolicyModelAvailability#policy_type}
   */
   readonly policyType: string;
   /**
   * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#workspace_id GuardrailPolicyModelAvailability#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#workspace_id GuardrailPolicyModelAvailability#workspace_id}
   */
   readonly workspaceId?: string;
 }
 export interface GuardrailPolicyModelAvailabilityConfigA {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#allow_safety_retention_google GuardrailPolicyModelAvailability#allow_safety_retention_google}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#allow_provisional_providers GuardrailPolicyModelAvailability#allow_provisional_providers}
+  */
+  readonly allowProvisionalProviders?: boolean | cdktf.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#allow_safety_retention_google GuardrailPolicyModelAvailability#allow_safety_retention_google}
   */
   readonly allowSafetyRetentionGoogle?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#allow_safety_retention_other GuardrailPolicyModelAvailability#allow_safety_retention_other}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#allow_safety_retention_openai GuardrailPolicyModelAvailability#allow_safety_retention_openai}
+  */
+  readonly allowSafetyRetentionOpenai?: boolean | cdktf.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#allow_safety_retention_other GuardrailPolicyModelAvailability#allow_safety_retention_other}
   */
   readonly allowSafetyRetentionOther?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#allowed_data_regions GuardrailPolicyModelAvailability#allowed_data_regions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#allowed_data_regions GuardrailPolicyModelAvailability#allowed_data_regions}
   */
   readonly allowedDataRegions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#allowed_models GuardrailPolicyModelAvailability#allowed_models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#allowed_models GuardrailPolicyModelAvailability#allowed_models}
   */
   readonly allowedModels?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#allowed_providers GuardrailPolicyModelAvailability#allowed_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#allowed_providers GuardrailPolicyModelAvailability#allowed_providers}
   */
   readonly allowedProviders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enable_free_model_publication GuardrailPolicyModelAvailability#enable_free_model_publication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enable_free_model_publication GuardrailPolicyModelAvailability#enable_free_model_publication}
   */
   readonly enableFreeModelPublication?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enable_free_model_training GuardrailPolicyModelAvailability#enable_free_model_training}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enable_free_model_training GuardrailPolicyModelAvailability#enable_free_model_training}
   */
   readonly enableFreeModelTraining?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enable_paid_model_training GuardrailPolicyModelAvailability#enable_paid_model_training}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enable_paid_model_training GuardrailPolicyModelAvailability#enable_paid_model_training}
   */
   readonly enablePaidModelTraining?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enforce_first_party_harness_models GuardrailPolicyModelAvailability#enforce_first_party_harness_models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enforce_first_party_harness_models GuardrailPolicyModelAvailability#enforce_first_party_harness_models}
   */
   readonly enforceFirstPartyHarnessModels?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enforce_zdr GuardrailPolicyModelAvailability#enforce_zdr}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enforce_zdr GuardrailPolicyModelAvailability#enforce_zdr}
   */
   readonly enforceZdr?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enforce_zdr_anthropic GuardrailPolicyModelAvailability#enforce_zdr_anthropic}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enforce_zdr_anthropic GuardrailPolicyModelAvailability#enforce_zdr_anthropic}
   */
   readonly enforceZdrAnthropic?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enforce_zdr_google GuardrailPolicyModelAvailability#enforce_zdr_google}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enforce_zdr_google GuardrailPolicyModelAvailability#enforce_zdr_google}
   */
   readonly enforceZdrGoogle?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enforce_zdr_openai GuardrailPolicyModelAvailability#enforce_zdr_openai}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enforce_zdr_openai GuardrailPolicyModelAvailability#enforce_zdr_openai}
   */
   readonly enforceZdrOpenai?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enforce_zdr_other GuardrailPolicyModelAvailability#enforce_zdr_other}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enforce_zdr_other GuardrailPolicyModelAvailability#enforce_zdr_other}
   */
   readonly enforceZdrOther?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#enforce_zdr_xai GuardrailPolicyModelAvailability#enforce_zdr_xai}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#enforce_zdr_xai GuardrailPolicyModelAvailability#enforce_zdr_xai}
   */
   readonly enforceZdrXai?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#ignored_models GuardrailPolicyModelAvailability#ignored_models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#ignored_models GuardrailPolicyModelAvailability#ignored_models}
   */
   readonly ignoredModels?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#ignored_providers GuardrailPolicyModelAvailability#ignored_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#ignored_providers GuardrailPolicyModelAvailability#ignored_providers}
   */
   readonly ignoredProviders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#platform_banned_authors GuardrailPolicyModelAvailability#platform_banned_authors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#platform_banned_authors GuardrailPolicyModelAvailability#platform_banned_authors}
   */
   readonly platformBannedAuthors?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#platform_banned_models GuardrailPolicyModelAvailability#platform_banned_models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#platform_banned_models GuardrailPolicyModelAvailability#platform_banned_models}
   */
   readonly platformBannedModels?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#platform_banned_providers GuardrailPolicyModelAvailability#platform_banned_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#platform_banned_providers GuardrailPolicyModelAvailability#platform_banned_providers}
   */
   readonly platformBannedProviders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#require_eu_data_region GuardrailPolicyModelAvailability#require_eu_data_region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#require_eu_data_region GuardrailPolicyModelAvailability#require_eu_data_region}
   */
   readonly requireEuDataRegion?: boolean | cdktf.IResolvable;
 }
@@ -153,7 +167,9 @@ export function guardrailPolicyModelAvailabilityConfigAToTerraform(struct?: Guar
     throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
   }
   return {
+    allow_provisional_providers: cdktf.booleanToTerraform(struct!.allowProvisionalProviders),
     allow_safety_retention_google: cdktf.booleanToTerraform(struct!.allowSafetyRetentionGoogle),
+    allow_safety_retention_openai: cdktf.booleanToTerraform(struct!.allowSafetyRetentionOpenai),
     allow_safety_retention_other: cdktf.booleanToTerraform(struct!.allowSafetyRetentionOther),
     allowed_data_regions: cdktf.listMapper(cdktf.stringToTerraform, false)(struct!.allowedDataRegions),
     allowed_models: cdktf.listMapper(cdktf.stringToTerraform, false)(struct!.allowedModels),
@@ -184,8 +200,20 @@ export function guardrailPolicyModelAvailabilityConfigAToHclTerraform(struct?: G
     throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
   }
   const attrs = {
+    allow_provisional_providers: {
+      value: cdktf.booleanToHclTerraform(struct!.allowProvisionalProviders),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
     allow_safety_retention_google: {
       value: cdktf.booleanToHclTerraform(struct!.allowSafetyRetentionGoogle),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    allow_safety_retention_openai: {
+      value: cdktf.booleanToHclTerraform(struct!.allowSafetyRetentionOpenai),
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
@@ -334,9 +362,17 @@ export class GuardrailPolicyModelAvailabilityConfigAOutputReference extends cdkt
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._allowProvisionalProviders !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.allowProvisionalProviders = this._allowProvisionalProviders;
+    }
     if (this._allowSafetyRetentionGoogle !== undefined) {
       hasAnyValues = true;
       internalValueResult.allowSafetyRetentionGoogle = this._allowSafetyRetentionGoogle;
+    }
+    if (this._allowSafetyRetentionOpenai !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.allowSafetyRetentionOpenai = this._allowSafetyRetentionOpenai;
     }
     if (this._allowSafetyRetentionOther !== undefined) {
       hasAnyValues = true;
@@ -425,7 +461,9 @@ export class GuardrailPolicyModelAvailabilityConfigAOutputReference extends cdkt
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._allowProvisionalProviders = undefined;
       this._allowSafetyRetentionGoogle = undefined;
+      this._allowSafetyRetentionOpenai = undefined;
       this._allowSafetyRetentionOther = undefined;
       this._allowedDataRegions = undefined;
       this._allowedModels = undefined;
@@ -454,7 +492,9 @@ export class GuardrailPolicyModelAvailabilityConfigAOutputReference extends cdkt
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._allowProvisionalProviders = value.allowProvisionalProviders;
       this._allowSafetyRetentionGoogle = value.allowSafetyRetentionGoogle;
+      this._allowSafetyRetentionOpenai = value.allowSafetyRetentionOpenai;
       this._allowSafetyRetentionOther = value.allowSafetyRetentionOther;
       this._allowedDataRegions = value.allowedDataRegions;
       this._allowedModels = value.allowedModels;
@@ -478,6 +518,22 @@ export class GuardrailPolicyModelAvailabilityConfigAOutputReference extends cdkt
     }
   }
 
+  // allow_provisional_providers - computed: true, optional: true, required: false
+  private _allowProvisionalProviders?: boolean | cdktf.IResolvable; 
+  public get allowProvisionalProviders() {
+    return this.getBooleanAttribute('allow_provisional_providers');
+  }
+  public set allowProvisionalProviders(value: boolean | cdktf.IResolvable) {
+    this._allowProvisionalProviders = value;
+  }
+  public resetAllowProvisionalProviders() {
+    this._allowProvisionalProviders = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get allowProvisionalProvidersInput() {
+    return this._allowProvisionalProviders;
+  }
+
   // allow_safety_retention_google - computed: true, optional: true, required: false
   private _allowSafetyRetentionGoogle?: boolean | cdktf.IResolvable; 
   public get allowSafetyRetentionGoogle() {
@@ -492,6 +548,22 @@ export class GuardrailPolicyModelAvailabilityConfigAOutputReference extends cdkt
   // Temporarily expose input value. Use with caution.
   public get allowSafetyRetentionGoogleInput() {
     return this._allowSafetyRetentionGoogle;
+  }
+
+  // allow_safety_retention_openai - computed: true, optional: true, required: false
+  private _allowSafetyRetentionOpenai?: boolean | cdktf.IResolvable; 
+  public get allowSafetyRetentionOpenai() {
+    return this.getBooleanAttribute('allow_safety_retention_openai');
+  }
+  public set allowSafetyRetentionOpenai(value: boolean | cdktf.IResolvable) {
+    this._allowSafetyRetentionOpenai = value;
+  }
+  public resetAllowSafetyRetentionOpenai() {
+    this._allowSafetyRetentionOpenai = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get allowSafetyRetentionOpenaiInput() {
+    return this._allowSafetyRetentionOpenai;
   }
 
   // allow_safety_retention_other - computed: true, optional: true, required: false
@@ -816,7 +888,7 @@ export class GuardrailPolicyModelAvailabilityConfigAOutputReference extends cdkt
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability}
 */
 export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
 
@@ -832,7 +904,7 @@ export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a GuardrailPolicyModelAvailability resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuardrailPolicyModelAvailability to import
-  * @param importFromId The id of the existing GuardrailPolicyModelAvailability that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuardrailPolicyModelAvailability that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuardrailPolicyModelAvailability to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -844,7 +916,7 @@ export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/resources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -855,7 +927,7 @@ export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_guardrail_policy_model_availability',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.280'
+        providerVersion: '0.3.418'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
@@ -869,6 +941,7 @@ export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
     this._config.internalValue = config.config;
     this._isWorkspaceDefault = config.isWorkspaceDefault;
     this._memberIds = config.memberIds;
+    this._moveExistingAssignments = config.moveExistingAssignments;
     this._name = config.name;
     this._optedOutApiKeyHashes = config.optedOutApiKeyHashes;
     this._optedOutMemberIds = config.optedOutMemberIds;
@@ -944,6 +1017,22 @@ export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get memberIdsInput() {
     return this._memberIds;
+  }
+
+  // move_existing_assignments - computed: false, optional: true, required: false
+  private _moveExistingAssignments?: boolean | cdktf.IResolvable; 
+  public get moveExistingAssignments() {
+    return this.getBooleanAttribute('move_existing_assignments');
+  }
+  public set moveExistingAssignments(value: boolean | cdktf.IResolvable) {
+    this._moveExistingAssignments = value;
+  }
+  public resetMoveExistingAssignments() {
+    this._moveExistingAssignments = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get moveExistingAssignmentsInput() {
+    return this._moveExistingAssignments;
   }
 
   // name - computed: false, optional: false, required: true
@@ -1055,6 +1144,7 @@ export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
       config: guardrailPolicyModelAvailabilityConfigAToTerraform(this._config.internalValue),
       is_workspace_default: cdktf.booleanToTerraform(this._isWorkspaceDefault),
       member_ids: cdktf.listMapper(cdktf.stringToTerraform, false)(this._memberIds),
+      move_existing_assignments: cdktf.booleanToTerraform(this._moveExistingAssignments),
       name: cdktf.stringToTerraform(this._name),
       opted_out_api_key_hashes: cdktf.listMapper(cdktf.stringToTerraform, false)(this._optedOutApiKeyHashes),
       opted_out_member_ids: cdktf.listMapper(cdktf.stringToTerraform, false)(this._optedOutMemberIds),
@@ -1088,6 +1178,12 @@ export class GuardrailPolicyModelAvailability extends cdktf.TerraformResource {
         isBlock: false,
         type: "list",
         storageClassType: "stringList",
+      },
+      move_existing_assignments: {
+        value: cdktf.booleanToHclTerraform(this._moveExistingAssignments),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
       },
       name: {
         value: cdktf.stringToHclTerraform(this._name),

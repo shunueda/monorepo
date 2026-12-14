@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_moderation
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_moderation
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,7 +10,7 @@ export interface DataOpenrouterGuardrailPolicyModerationConfig extends cdktf.Ter
   /**
   * Policy ID
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_moderation#id DataOpenrouterGuardrailPolicyModeration#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_moderation#id DataOpenrouterGuardrailPolicyModeration#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -19,7 +19,7 @@ export interface DataOpenrouterGuardrailPolicyModerationConfig extends cdktf.Ter
   /**
   * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_moderation#workspace_id DataOpenrouterGuardrailPolicyModeration#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_moderation#workspace_id DataOpenrouterGuardrailPolicyModeration#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -997,91 +997,6 @@ export class DataOpenrouterGuardrailPolicyModerationConfigContentFiltersList ext
     return new DataOpenrouterGuardrailPolicyModerationConfigContentFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
-export interface DataOpenrouterGuardrailPolicyModerationConfigPiiFilters {
-}
-
-export function dataOpenrouterGuardrailPolicyModerationConfigPiiFiltersToTerraform(struct?: DataOpenrouterGuardrailPolicyModerationConfigPiiFilters): any {
-  if (!cdktf.canInspect(struct) || cdktf.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktf.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
-  }
-  return {
-  }
-}
-
-
-export function dataOpenrouterGuardrailPolicyModerationConfigPiiFiltersToHclTerraform(struct?: DataOpenrouterGuardrailPolicyModerationConfigPiiFilters): any {
-  if (!cdktf.canInspect(struct) || cdktf.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktf.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataOpenrouterGuardrailPolicyModerationConfigPiiFiltersOutputReference extends cdktf.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktf.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataOpenrouterGuardrailPolicyModerationConfigPiiFilters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataOpenrouterGuardrailPolicyModerationConfigPiiFilters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // action - computed: true, optional: false, required: false
-  public get action() {
-    return this.getStringAttribute('action');
-  }
-
-  // entity_type - computed: true, optional: false, required: false
-  public get entityType() {
-    return this.getStringAttribute('entity_type');
-  }
-
-  // score_threshold - computed: true, optional: false, required: false
-  public get scoreThreshold() {
-    return this.getNumberAttribute('score_threshold');
-  }
-}
-
-export class DataOpenrouterGuardrailPolicyModerationConfigPiiFiltersList extends cdktf.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(protected terraformResource: cdktf.IInterpolatingParent, protected terraformAttribute: string, protected wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet)
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataOpenrouterGuardrailPolicyModerationConfigPiiFiltersOutputReference {
-    return new DataOpenrouterGuardrailPolicyModerationConfigPiiFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
 export interface DataOpenrouterGuardrailPolicyModerationConfigA {
 }
 
@@ -1142,20 +1057,10 @@ export class DataOpenrouterGuardrailPolicyModerationConfigAOutputReference exten
     return this.getBooleanAttribute('broadcast_model_armor_flagged_requests');
   }
 
-  // content_filter_blocks_requests - computed: true, optional: false, required: false
-  public get contentFilterBlocksRequests() {
-    return this.getBooleanAttribute('content_filter_blocks_requests');
-  }
-
   // content_filter_builtins - computed: true, optional: false, required: false
   private _contentFilterBuiltins = new DataOpenrouterGuardrailPolicyModerationConfigContentFilterBuiltinsList(this, "content_filter_builtins", false);
   public get contentFilterBuiltins() {
     return this._contentFilterBuiltins;
-  }
-
-  // content_filter_patterns - computed: true, optional: false, required: false
-  public get contentFilterPatterns() {
-    return this.getListAttribute('content_filter_patterns');
   }
 
   // content_filters - computed: true, optional: false, required: false
@@ -1184,12 +1089,6 @@ export class DataOpenrouterGuardrailPolicyModerationConfigAOutputReference exten
     return this.getStringAttribute('model_armor_injection_protection_mode');
   }
 
-  // pii_filters - computed: true, optional: false, required: false
-  private _piiFilters = new DataOpenrouterGuardrailPolicyModerationConfigPiiFiltersList(this, "pii_filters", false);
-  public get piiFilters() {
-    return this._piiFilters;
-  }
-
   // platform_image_moderated_providers - computed: true, optional: false, required: false
   public get platformImageModeratedProviders() {
     return this.getListAttribute('platform_image_moderated_providers');
@@ -1202,7 +1101,7 @@ export class DataOpenrouterGuardrailPolicyModerationConfigAOutputReference exten
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_moderation openrouter_guardrail_policy_moderation}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_moderation openrouter_guardrail_policy_moderation}
 */
 export class DataOpenrouterGuardrailPolicyModeration extends cdktf.TerraformDataSource {
 
@@ -1218,7 +1117,7 @@ export class DataOpenrouterGuardrailPolicyModeration extends cdktf.TerraformData
   * Generates CDKTF code for importing a DataOpenrouterGuardrailPolicyModeration resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterGuardrailPolicyModeration to import
-  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyModeration that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_moderation#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyModeration that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_moderation#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterGuardrailPolicyModeration to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -1230,7 +1129,7 @@ export class DataOpenrouterGuardrailPolicyModeration extends cdktf.TerraformData
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_moderation openrouter_guardrail_policy_moderation} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_moderation openrouter_guardrail_policy_moderation} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1241,7 +1140,7 @@ export class DataOpenrouterGuardrailPolicyModeration extends cdktf.TerraformData
       terraformResourceType: 'openrouter_guardrail_policy_moderation',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.280'
+        providerVersion: '0.3.418'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

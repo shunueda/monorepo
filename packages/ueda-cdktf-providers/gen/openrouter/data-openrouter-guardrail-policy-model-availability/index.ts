@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_model_availability
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_model_availability
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,7 +10,7 @@ export interface DataOpenrouterGuardrailPolicyModelAvailabilityConfig extends cd
   /**
   * Policy ID
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_model_availability#id DataOpenrouterGuardrailPolicyModelAvailability#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_model_availability#id DataOpenrouterGuardrailPolicyModelAvailability#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -19,7 +19,7 @@ export interface DataOpenrouterGuardrailPolicyModelAvailabilityConfig extends cd
   /**
   * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_model_availability#workspace_id DataOpenrouterGuardrailPolicyModelAvailability#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_model_availability#workspace_id DataOpenrouterGuardrailPolicyModelAvailability#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -72,9 +72,19 @@ export class DataOpenrouterGuardrailPolicyModelAvailabilityConfigAOutputReferenc
     }
   }
 
+  // allow_provisional_providers - computed: true, optional: false, required: false
+  public get allowProvisionalProviders() {
+    return this.getBooleanAttribute('allow_provisional_providers');
+  }
+
   // allow_safety_retention_google - computed: true, optional: false, required: false
   public get allowSafetyRetentionGoogle() {
     return this.getBooleanAttribute('allow_safety_retention_google');
+  }
+
+  // allow_safety_retention_openai - computed: true, optional: false, required: false
+  public get allowSafetyRetentionOpenai() {
+    return this.getBooleanAttribute('allow_safety_retention_openai');
   }
 
   // allow_safety_retention_other - computed: true, optional: false, required: false
@@ -179,7 +189,7 @@ export class DataOpenrouterGuardrailPolicyModelAvailabilityConfigAOutputReferenc
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability}
 */
 export class DataOpenrouterGuardrailPolicyModelAvailability extends cdktf.TerraformDataSource {
 
@@ -195,7 +205,7 @@ export class DataOpenrouterGuardrailPolicyModelAvailability extends cdktf.Terraf
   * Generates CDKTF code for importing a DataOpenrouterGuardrailPolicyModelAvailability resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterGuardrailPolicyModelAvailability to import
-  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyModelAvailability that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_model_availability#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyModelAvailability that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_model_availability#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterGuardrailPolicyModelAvailability to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -207,7 +217,7 @@ export class DataOpenrouterGuardrailPolicyModelAvailability extends cdktf.Terraf
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.280/docs/data-sources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_model_availability openrouter_guardrail_policy_model_availability} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -218,7 +228,7 @@ export class DataOpenrouterGuardrailPolicyModelAvailability extends cdktf.Terraf
       terraformResourceType: 'openrouter_guardrail_policy_model_availability',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.280'
+        providerVersion: '0.3.418'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

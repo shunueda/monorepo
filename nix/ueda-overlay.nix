@@ -51,7 +51,7 @@ lib.composeManyExtensions [
     in
     {
       # Custom packages
-      inherit (self.packages.${system}) displaymode;
+      inherit (self.packages.${system}) displaymode janet-lsp;
 
       inherit (pkgs-unstable)
         # Backport from unstable
