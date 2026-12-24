@@ -16,15 +16,6 @@
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    dune2nix = {
-      url = "github:anteriorcore/dune2nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.devshell.follows = "devshell";
-      inputs.flake-parts.follows = "flake-parts";
-      inputs.systems.follows = "systems";
-      inputs.tools.follows = "tools";
-      inputs.treefmt-nix.follows = "treefmt-nix";
-    };
     emacs-overlay = {
       url = "github:nix-community/emacs-overlay";
       inputs.nixpkgs-stable.follows = "nixpkgs";

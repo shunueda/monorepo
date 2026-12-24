@@ -175,6 +175,7 @@ in
               neocaml
               nix-ts-mode
               no-littering
+              ocaml-eglot
               orderless
               org-modern
               paredit

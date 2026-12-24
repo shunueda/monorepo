@@ -77,5 +77,4 @@ lib.composeManyExtensions [
     }
   )
   inputs.emacs-overlay.overlays.package
-  inputs.dune2nix.overlays.dune
 ]

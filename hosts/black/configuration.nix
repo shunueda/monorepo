@@ -29,7 +29,7 @@ in
           extraSpecialArgs = specialArgs;
           users.${user} = {
             imports = [ ./users/ueda.nix ];
-            home.stateVersion = "26.05";
+            home.stateVersion = "26.11";
           };
         };
         networking = {
@@ -62,7 +62,7 @@ in
             };
           };
         };
-        system.stateVersion = "26.05";
+        system.stateVersion = "26.11";
         users.users.${user} = {
           extraGroups = [
             "wheel"

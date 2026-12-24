@@ -251,6 +251,12 @@
 (use-package embark-consult :hook (embark-collect-mode . consult-preview-at-point-mode))
 
 (use-package
+  ocaml-eglot
+  :hook
+  (neocaml-base-mode . ocaml-eglot-mode)
+  (ocaml-eglot-mode . eglot-ensure))
+
+(use-package
   org
   :config
   ;; OCaml uses Tuareg by default, but I use neocaml.
@@ -295,6 +301,7 @@
   :ensure t
   :bind ("C-x w" . elfeed)
   :config (setq elfeed-feeds '("https://www.takeokunn.org/index.xml")))
+
 (use-package
   eglot
   :custom (eglot-extend-to-xref t)
@@ -305,17 +312,17 @@
   (nix-ts-mode . eglot-ensure)
   (python-ts-mode . eglot-ensure)
   (go-ts-mode . eglot-ensure)
-  (neocaml-mode . eglot-ensure)
   (terraform-mode . eglot-ensure)
   (janet-ts-mode . eglot-ensure)
+  (c-ts-mode . eglot-ensure)
   :config
   (add-to-list 'eglot-server-programs '(nix-ts-mode . ("nixd")))
   (add-to-list 'eglot-server-programs '(python-ts-mode . ("pylsp")))
   (add-to-list 'eglot-server-programs '(go-ts-mode . ("gopls")))
   (add-to-list 'eglot-server-programs '(kotlin-ts-mode . ("kotlin-language-server")))
-  (add-to-list 'eglot-server-programs '(neocaml-mode . ("ocamllsp")))
   (add-to-list 'eglot-server-programs '(terraform-mode . ("tofu-ls" "serve")))
   (add-to-list 'eglot-server-programs '(janet-ts-mode . ("janet-lsp")))
+  (add-to-list 'eglot-server-programs '(c-ts-mode . ("clangd")))
 
   (defun ueda/rust-analyzer-contact (_interactive)
     (let*
