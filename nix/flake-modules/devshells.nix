@@ -42,7 +42,7 @@
               # https://discuss.ocaml.org/t/issue-with-gel-prevents-install-of-jane-street-core-under-5-3-0/16909/5
               gnupatch
             ];
-          env = lib.optionals pkgs.stdenv.isDarwin [
+          env = lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
             {
               name = "SDKROOT";
               value = pkgs.apple-sdk_26;

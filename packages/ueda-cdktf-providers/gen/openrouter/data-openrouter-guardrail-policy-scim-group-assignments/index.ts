@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignments
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignments
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -115,7 +115,7 @@ export class DataOpenrouterGuardrailPolicyScimGroupAssignmentsDataList extends c
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignments openrouter_guardrail_policy_scim_group_assignments}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignments openrouter_guardrail_policy_scim_group_assignments}
 */
 export class DataOpenrouterGuardrailPolicyScimGroupAssignments extends cdktf.TerraformDataSource {
 
@@ -131,7 +131,7 @@ export class DataOpenrouterGuardrailPolicyScimGroupAssignments extends cdktf.Ter
   * Generates CDKTF code for importing a DataOpenrouterGuardrailPolicyScimGroupAssignments resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterGuardrailPolicyScimGroupAssignments to import
-  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyScimGroupAssignments that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignments#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyScimGroupAssignments that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignments#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterGuardrailPolicyScimGroupAssignments to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -143,7 +143,7 @@ export class DataOpenrouterGuardrailPolicyScimGroupAssignments extends cdktf.Ter
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignments openrouter_guardrail_policy_scim_group_assignments} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignments openrouter_guardrail_policy_scim_group_assignments} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -154,7 +154,7 @@ export class DataOpenrouterGuardrailPolicyScimGroupAssignments extends cdktf.Ter
       terraformResourceType: 'openrouter_guardrail_policy_scim_group_assignments',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

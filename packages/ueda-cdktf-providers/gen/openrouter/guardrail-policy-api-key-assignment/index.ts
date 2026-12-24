@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,31 +10,31 @@ export interface GuardrailPolicyApiKeyAssignmentConfig extends cdktf.TerraformMe
   /**
   * Hash of the API key to assign the policy to, for example `openrouter_api_key.example.hash`. Not the secret key itself. Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment#key_hash GuardrailPolicyApiKeyAssignment#key_hash}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment#key_hash GuardrailPolicyApiKeyAssignment#key_hash}
   */
   readonly keyHash: string;
   /**
   * ID of the policy to assign, for example `openrouter_guardrail_policy_moderation.example.id`. Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment#policy_id GuardrailPolicyApiKeyAssignment#policy_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment#policy_id GuardrailPolicyApiKeyAssignment#policy_id}
   */
   readonly policyId: string;
   /**
   * Type of the policy being assigned: `budget`, `model_availability`, `moderation` or `rate_limit`. Must match the policy's own type. This provider creates `budget`, `model_availability` and `moderation` policies; a `rate_limit` policy is created elsewhere. Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment#policy_type GuardrailPolicyApiKeyAssignment#policy_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment#policy_type GuardrailPolicyApiKeyAssignment#policy_type}
   */
   readonly policyType: string;
   /**
   * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment#workspace_id GuardrailPolicyApiKeyAssignment#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment#workspace_id GuardrailPolicyApiKeyAssignment#workspace_id}
   */
   readonly workspaceId?: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment openrouter_guardrail_policy_api_key_assignment}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment openrouter_guardrail_policy_api_key_assignment}
 */
 export class GuardrailPolicyApiKeyAssignment extends cdktf.TerraformResource {
 
@@ -50,7 +50,7 @@ export class GuardrailPolicyApiKeyAssignment extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a GuardrailPolicyApiKeyAssignment resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuardrailPolicyApiKeyAssignment to import
-  * @param importFromId The id of the existing GuardrailPolicyApiKeyAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuardrailPolicyApiKeyAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuardrailPolicyApiKeyAssignment to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -62,7 +62,7 @@ export class GuardrailPolicyApiKeyAssignment extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_api_key_assignment openrouter_guardrail_policy_api_key_assignment} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_api_key_assignment openrouter_guardrail_policy_api_key_assignment} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -73,7 +73,7 @@ export class GuardrailPolicyApiKeyAssignment extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_guardrail_policy_api_key_assignment',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

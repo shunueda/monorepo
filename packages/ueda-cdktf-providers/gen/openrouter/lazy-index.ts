@@ -19,10 +19,13 @@ Object.defineProperty(exports, 'organizationSettings', { get: function () { retu
 Object.defineProperty(exports, 'privateEndpoint', { get: function () { return require('./private-endpoint'); } });
 Object.defineProperty(exports, 'scimGroupMapping', { get: function () { return require('./scim-group-mapping'); } });
 Object.defineProperty(exports, 'scimOrganizationRoleMapping', { get: function () { return require('./scim-organization-role-mapping'); } });
+Object.defineProperty(exports, 'shadowRule', { get: function () { return require('./shadow-rule'); } });
 Object.defineProperty(exports, 'workspace', { get: function () { return require('./workspace'); } });
 Object.defineProperty(exports, 'workspaceBudget', { get: function () { return require('./workspace-budget'); } });
 Object.defineProperty(exports, 'workspaceDefaultGuardrail', { get: function () { return require('./workspace-default-guardrail'); } });
 Object.defineProperty(exports, 'workspaceMember', { get: function () { return require('./workspace-member'); } });
+Object.defineProperty(exports, 'workspaceRoutingConfig', { get: function () { return require('./workspace-routing-config'); } });
+Object.defineProperty(exports, 'workspaceShadowKey', { get: function () { return require('./workspace-shadow-key'); } });
 Object.defineProperty(exports, 'dataOpenrouterApiKey', { get: function () { return require('./data-openrouter-api-key'); } });
 Object.defineProperty(exports, 'dataOpenrouterApiKeys', { get: function () { return require('./data-openrouter-api-keys'); } });
 Object.defineProperty(exports, 'dataOpenrouterByokKey', { get: function () { return require('./data-openrouter-byok-key'); } });
@@ -53,10 +56,15 @@ Object.defineProperty(exports, 'dataOpenrouterScimGroupMapping', { get: function
 Object.defineProperty(exports, 'dataOpenrouterScimGroupMappings', { get: function () { return require('./data-openrouter-scim-group-mappings'); } });
 Object.defineProperty(exports, 'dataOpenrouterScimGroups', { get: function () { return require('./data-openrouter-scim-groups'); } });
 Object.defineProperty(exports, 'dataOpenrouterScimOrganizationRoleMappings', { get: function () { return require('./data-openrouter-scim-organization-role-mappings'); } });
+Object.defineProperty(exports, 'dataOpenrouterShadowRule', { get: function () { return require('./data-openrouter-shadow-rule'); } });
+Object.defineProperty(exports, 'dataOpenrouterShadowRuleTargets', { get: function () { return require('./data-openrouter-shadow-rule-targets'); } });
+Object.defineProperty(exports, 'dataOpenrouterShadowRules', { get: function () { return require('./data-openrouter-shadow-rules'); } });
 Object.defineProperty(exports, 'dataOpenrouterWorkspace', { get: function () { return require('./data-openrouter-workspace'); } });
 Object.defineProperty(exports, 'dataOpenrouterWorkspaceBudget', { get: function () { return require('./data-openrouter-workspace-budget'); } });
 Object.defineProperty(exports, 'dataOpenrouterWorkspaceBudgets', { get: function () { return require('./data-openrouter-workspace-budgets'); } });
 Object.defineProperty(exports, 'dataOpenrouterWorkspaceMembers', { get: function () { return require('./data-openrouter-workspace-members'); } });
+Object.defineProperty(exports, 'dataOpenrouterWorkspaceRoutingConfig', { get: function () { return require('./data-openrouter-workspace-routing-config'); } });
+Object.defineProperty(exports, 'dataOpenrouterWorkspaceRoutingConfigs', { get: function () { return require('./data-openrouter-workspace-routing-configs'); } });
 Object.defineProperty(exports, 'dataOpenrouterWorkspaces', { get: function () { return require('./data-openrouter-workspaces'); } });
 Object.defineProperty(exports, 'provider', { get: function () { return require('./provider'); } });
 

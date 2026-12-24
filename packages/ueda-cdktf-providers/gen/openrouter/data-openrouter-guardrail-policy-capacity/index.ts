@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_capacity
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_capacity
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,18 +10,18 @@ export interface DataOpenrouterGuardrailPolicyCapacityConfig extends cdktf.Terra
   /**
   * Policy ID
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_capacity#id DataOpenrouterGuardrailPolicyCapacity#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_capacity#id DataOpenrouterGuardrailPolicyCapacity#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
+  * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_capacity#workspace_id DataOpenrouterGuardrailPolicyCapacity#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_capacity#workspace_id DataOpenrouterGuardrailPolicyCapacity#workspace_id}
   */
-  readonly workspaceId: string;
+  readonly workspaceId?: string;
 }
 export interface DataOpenrouterGuardrailPolicyCapacityConfigLimitsModels {
 }
@@ -230,7 +230,7 @@ export class DataOpenrouterGuardrailPolicyCapacityConfigAOutputReference extends
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_capacity openrouter_guardrail_policy_capacity}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_capacity openrouter_guardrail_policy_capacity}
 */
 export class DataOpenrouterGuardrailPolicyCapacity extends cdktf.TerraformDataSource {
 
@@ -246,7 +246,7 @@ export class DataOpenrouterGuardrailPolicyCapacity extends cdktf.TerraformDataSo
   * Generates CDKTF code for importing a DataOpenrouterGuardrailPolicyCapacity resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterGuardrailPolicyCapacity to import
-  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyCapacity that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_capacity#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyCapacity that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_capacity#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterGuardrailPolicyCapacity to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -258,7 +258,7 @@ export class DataOpenrouterGuardrailPolicyCapacity extends cdktf.TerraformDataSo
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_capacity openrouter_guardrail_policy_capacity} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_capacity openrouter_guardrail_policy_capacity} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -269,7 +269,7 @@ export class DataOpenrouterGuardrailPolicyCapacity extends cdktf.TerraformDataSo
       terraformResourceType: 'openrouter_guardrail_policy_capacity',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
@@ -361,13 +361,16 @@ export class DataOpenrouterGuardrailPolicyCapacity extends cdktf.TerraformDataSo
     return this.getStringAttribute('updated_at');
   }
 
-  // workspace_id - computed: false, optional: false, required: true
+  // workspace_id - computed: false, optional: true, required: false
   private _workspaceId?: string; 
   public get workspaceId() {
     return this.getStringAttribute('workspace_id');
   }
   public set workspaceId(value: string) {
     this._workspaceId = value;
+  }
+  public resetWorkspaceId() {
+    this._workspaceId = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get workspaceIdInput() {

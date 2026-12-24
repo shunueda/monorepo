@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -8,31 +8,31 @@ import * as cdktf from 'cdktf';
 
 export interface GuardrailPolicyAccountBudgetConfig extends cdktf.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#config GuardrailPolicyAccountBudget#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#config GuardrailPolicyAccountBudget#config}
   */
   readonly config: GuardrailPolicyAccountBudgetConfigA;
   /**
   * Cover every workspace in the account except `opted_out_workspace_ids`. Set it to `false` to unset that status. Only one policy of a type can be the account default: declaring it on a second policy of the same type unsets it on the first and clears its coverage, so two policies that both declare it change on every run. Destroying a policy that holds this status is refused: the route deletes the account default with no complaint and cannot restore it, so a destroy fails and names the two ways forward.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#is_default GuardrailPolicyAccountBudget#is_default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#is_default GuardrailPolicyAccountBudget#is_default}
   */
   readonly isDefault?: boolean | cdktf.IResolvable;
   /**
   * Policy name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#name GuardrailPolicyAccountBudget#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#name GuardrailPolicyAccountBudget#name}
   */
   readonly name: string;
   /**
   * Workspaces left out of a default policy. Only the account default accepts these, and the API answers a policy that is not the default with 400 when it carries them, so flipping `is_default` off drops them: these require an effective `is_default = true`, and a write that carries them while the flag is false or unset is refused.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#opted_out_workspace_ids GuardrailPolicyAccountBudget#opted_out_workspace_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#opted_out_workspace_ids GuardrailPolicyAccountBudget#opted_out_workspace_ids}
   */
   readonly optedOutWorkspaceIds?: string[];
   /**
   * Workspaces a policy covers when it is not the default. For the account default this attribute reads back the workspaces currently resolving to it, which is more than what was configured, and the provider does not send it while `is_default` is true.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#workspace_ids GuardrailPolicyAccountBudget#workspace_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#workspace_ids GuardrailPolicyAccountBudget#workspace_ids}
   */
   readonly workspaceIds?: string[];
 }
@@ -40,19 +40,19 @@ export interface GuardrailPolicyAccountBudgetConfigA {
   /**
   * Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#include_byok_in_budgets GuardrailPolicyAccountBudget#include_byok_in_budgets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#include_byok_in_budgets GuardrailPolicyAccountBudget#include_byok_in_budgets}
   */
   readonly includeByokInBudgets: boolean | cdktf.IResolvable;
   /**
-  * Spending limit in USD. Must be provided together with `reset_interval`: a request that sets only one of the two is rejected with a 400.
+  * Spending limit in USD
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#limit_usd GuardrailPolicyAccountBudget#limit_usd}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#limit_usd GuardrailPolicyAccountBudget#limit_usd}
   */
   readonly limitUsd?: number;
   /**
   * Interval at which the limit resets (daily, weekly, monthly). must be one of ["daily", "weekly", "monthly"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#reset_interval GuardrailPolicyAccountBudget#reset_interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#reset_interval GuardrailPolicyAccountBudget#reset_interval}
   */
   readonly resetInterval?: string;
 }
@@ -201,7 +201,7 @@ export class GuardrailPolicyAccountBudgetConfigAOutputReference extends cdktf.Co
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget openrouter_guardrail_policy_account_budget}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget openrouter_guardrail_policy_account_budget}
 */
 export class GuardrailPolicyAccountBudget extends cdktf.TerraformResource {
 
@@ -217,7 +217,7 @@ export class GuardrailPolicyAccountBudget extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a GuardrailPolicyAccountBudget resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuardrailPolicyAccountBudget to import
-  * @param importFromId The id of the existing GuardrailPolicyAccountBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuardrailPolicyAccountBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuardrailPolicyAccountBudget to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -229,7 +229,7 @@ export class GuardrailPolicyAccountBudget extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_account_budget openrouter_guardrail_policy_account_budget} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_account_budget openrouter_guardrail_policy_account_budget} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -240,7 +240,7 @@ export class GuardrailPolicyAccountBudget extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_guardrail_policy_account_budget',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

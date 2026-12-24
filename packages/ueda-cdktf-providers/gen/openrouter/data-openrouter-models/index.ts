@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,301 +10,313 @@ export interface DataOpenrouterModelsConfig extends cdktf.TerraformMetaArguments
   /**
   * Filter models by architecture/model family (e.g. GPT, Claude, Gemini, Llama).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#arch DataOpenrouterModels#arch}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#arch DataOpenrouterModels#arch}
   */
   readonly arch?: string;
   /**
   * Filter models by use case category. must be one of ["programming", "roleplay", "marketing", "marketing/seo", "technology", "science", "translation", "legal", "finance", "health", "trivia", "academia"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#category DataOpenrouterModels#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#category DataOpenrouterModels#category}
   */
   readonly category?: string;
   /**
   * Minimum context length (tokens). Models with smaller context are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#context DataOpenrouterModels#context}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#context DataOpenrouterModels#context}
   */
   readonly context?: number;
   /**
   * Filter by distillation capability. "true" returns only distillable models, "false" excludes them. must be one of ["true", "false"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#distillable DataOpenrouterModels#distillable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#distillable DataOpenrouterModels#distillable}
   */
   readonly distillable?: string;
   /**
-  * Filter models by the request API paths they serve, as listed in each model's `endpoints` field. Comma-separated; a model must serve every listed path. Valid values: /api/v1/chat/completions, /api/v1/completions, /api/v1/messages, /api/v1/responses, /api/v1/embeddings, /api/v1/rerank, /api/alpha/decisions, /api/alpha/extractions, /api/v1/videos, /api/v1/audio/speech, /api/v1/audio/transcriptions, /api/v1/images, /api/v1/batches. When set without `output_modalities`, models of every output modality are considered (the companion `/api/alpha/extractions` route is served by text and decisions models alike).
+  * Filter models by the request API paths they serve, as listed in each model's `endpoints` field. Comma-separated; a model must serve every listed path. Valid values: /api/v1/chat/completions, /api/v1/completions, /api/v1/messages, /api/v1/responses, /api/v1/embeddings, /api/v1/rerank, /api/v1/decisions, /api/alpha/extractions, /api/v1/videos, /api/v1/audio/speech, /api/v1/audio/transcriptions, /api/v1/images, /api/v1/batches. Alias paths (/api/alpha/decisions, /api/v1/images/generations) are also accepted and match their documented path. When set without `output_modalities`, models of every output modality are considered (the companion `/api/alpha/extractions` route is served by text and decisions models alike).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#endpoints DataOpenrouterModels#endpoints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#endpoints DataOpenrouterModels#endpoints}
   */
   readonly endpoints?: string;
   /**
   * Filter models by input modality. Comma-separated list of: text, image, audio, file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#input_modalities DataOpenrouterModels#input_modalities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#input_modalities DataOpenrouterModels#input_modalities}
   */
   readonly inputModalities?: string;
   /**
   * Maximum model age in days since its creation date.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_age_days DataOpenrouterModels#max_age_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_age_days DataOpenrouterModels#max_age_days}
   */
   readonly maxAgeDays?: number;
   /**
   * Deprecated: Artificial Analysis has retired its Agentic Index; no model has a score, so this matches no model.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_agentic_index DataOpenrouterModels#max_agentic_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_agentic_index DataOpenrouterModels#max_agentic_index}
   */
   readonly maxAgenticIndex?: number;
   /**
+  * Maximum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_coding_agent_index DataOpenrouterModels#max_coding_agent_index}
+  */
+  readonly maxCodingAgentIndex?: number;
+  /**
   * Deprecated: Artificial Analysis has retired its Coding Index; no model has a score, so this matches no model.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_coding_index DataOpenrouterModels#max_coding_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_coding_index DataOpenrouterModels#max_coding_index}
   */
   readonly maxCodingIndex?: number;
   /**
   * Maximum Artificial Analysis Cyber Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_cyber_index DataOpenrouterModels#max_cyber_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_cyber_index DataOpenrouterModels#max_cyber_index}
   */
   readonly maxCyberIndex?: number;
   /**
   * Maximum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_decision_index DataOpenrouterModels#max_decision_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_decision_index DataOpenrouterModels#max_decision_index}
   */
   readonly maxDecisionIndex?: number;
   /**
   * Maximum Artificial Analysis Economics Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_economics_index DataOpenrouterModels#max_economics_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_economics_index DataOpenrouterModels#max_economics_index}
   */
   readonly maxEconomicsIndex?: number;
   /**
   * Maximum Artificial Analysis Engineering Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_engineering_index DataOpenrouterModels#max_engineering_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_engineering_index DataOpenrouterModels#max_engineering_index}
   */
   readonly maxEngineeringIndex?: number;
   /**
   * Maximum Artificial Analysis Finance & Accounting Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_finance_and_accounting_index DataOpenrouterModels#max_finance_and_accounting_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_finance_and_accounting_index DataOpenrouterModels#max_finance_and_accounting_index}
   */
   readonly maxFinanceAndAccountingIndex?: number;
   /**
   * Maximum Artificial Analysis Healthcare & Medical Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_healthcare_and_medical_index DataOpenrouterModels#max_healthcare_and_medical_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_healthcare_and_medical_index DataOpenrouterModels#max_healthcare_and_medical_index}
   */
   readonly maxHealthcareAndMedicalIndex?: number;
   /**
   * Maximum Artificial Analysis Intelligence Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_intelligence_index DataOpenrouterModels#max_intelligence_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_intelligence_index DataOpenrouterModels#max_intelligence_index}
   */
   readonly maxIntelligenceIndex?: number;
   /**
   * Maximum Artificial Analysis Legal Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_legal_index DataOpenrouterModels#max_legal_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_legal_index DataOpenrouterModels#max_legal_index}
   */
   readonly maxLegalIndex?: number;
   /**
   * Maximum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_multilingual_index DataOpenrouterModels#max_multilingual_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_multilingual_index DataOpenrouterModels#max_multilingual_index}
   */
   readonly maxMultilingualIndex?: number;
   /**
   * Maximum Artificial Analysis Openness Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_openness_index DataOpenrouterModels#max_openness_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_openness_index DataOpenrouterModels#max_openness_index}
   */
   readonly maxOpennessIndex?: number;
   /**
   * Maximum completion (output) price in $/M tokens.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_output_price DataOpenrouterModels#max_output_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_output_price DataOpenrouterModels#max_output_price}
   */
   readonly maxOutputPrice?: number;
   /**
   * Maximum prompt price in $/M tokens.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_price DataOpenrouterModels#max_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_price DataOpenrouterModels#max_price}
   */
   readonly maxPrice?: number;
   /**
   * Maximum Artificial Analysis Strategy & Ops Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_strategy_and_ops_index DataOpenrouterModels#max_strategy_and_ops_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_strategy_and_ops_index DataOpenrouterModels#max_strategy_and_ops_index}
   */
   readonly maxStrategyAndOpsIndex?: number;
   /**
   * Maximum tool-calling success rate, as a fraction in [0, 1].
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#max_tool_success_rate DataOpenrouterModels#max_tool_success_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#max_tool_success_rate DataOpenrouterModels#max_tool_success_rate}
   */
   readonly maxToolSuccessRate?: number;
   /**
   * Minimum model age in days since its creation date.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_age_days DataOpenrouterModels#min_age_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_age_days DataOpenrouterModels#min_age_days}
   */
   readonly minAgeDays?: number;
   /**
   * Deprecated: Artificial Analysis has retired its Agentic Index; no model has a score, so this matches no model.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_agentic_index DataOpenrouterModels#min_agentic_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_agentic_index DataOpenrouterModels#min_agentic_index}
   */
   readonly minAgenticIndex?: number;
   /**
+  * Minimum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_coding_agent_index DataOpenrouterModels#min_coding_agent_index}
+  */
+  readonly minCodingAgentIndex?: number;
+  /**
   * Deprecated: Artificial Analysis has retired its Coding Index; no model has a score, so this matches no model.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_coding_index DataOpenrouterModels#min_coding_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_coding_index DataOpenrouterModels#min_coding_index}
   */
   readonly minCodingIndex?: number;
   /**
   * Minimum Artificial Analysis Cyber Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_cyber_index DataOpenrouterModels#min_cyber_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_cyber_index DataOpenrouterModels#min_cyber_index}
   */
   readonly minCyberIndex?: number;
   /**
   * Minimum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_decision_index DataOpenrouterModels#min_decision_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_decision_index DataOpenrouterModels#min_decision_index}
   */
   readonly minDecisionIndex?: number;
   /**
   * Minimum Artificial Analysis Economics Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_economics_index DataOpenrouterModels#min_economics_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_economics_index DataOpenrouterModels#min_economics_index}
   */
   readonly minEconomicsIndex?: number;
   /**
   * Minimum Artificial Analysis Engineering Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_engineering_index DataOpenrouterModels#min_engineering_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_engineering_index DataOpenrouterModels#min_engineering_index}
   */
   readonly minEngineeringIndex?: number;
   /**
   * Minimum Artificial Analysis Finance & Accounting Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_finance_and_accounting_index DataOpenrouterModels#min_finance_and_accounting_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_finance_and_accounting_index DataOpenrouterModels#min_finance_and_accounting_index}
   */
   readonly minFinanceAndAccountingIndex?: number;
   /**
   * Minimum Artificial Analysis Healthcare & Medical Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_healthcare_and_medical_index DataOpenrouterModels#min_healthcare_and_medical_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_healthcare_and_medical_index DataOpenrouterModels#min_healthcare_and_medical_index}
   */
   readonly minHealthcareAndMedicalIndex?: number;
   /**
   * Minimum Artificial Analysis Intelligence Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_intelligence_index DataOpenrouterModels#min_intelligence_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_intelligence_index DataOpenrouterModels#min_intelligence_index}
   */
   readonly minIntelligenceIndex?: number;
   /**
   * Minimum Artificial Analysis Legal Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_legal_index DataOpenrouterModels#min_legal_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_legal_index DataOpenrouterModels#min_legal_index}
   */
   readonly minLegalIndex?: number;
   /**
   * Minimum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_multilingual_index DataOpenrouterModels#min_multilingual_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_multilingual_index DataOpenrouterModels#min_multilingual_index}
   */
   readonly minMultilingualIndex?: number;
   /**
   * Minimum Artificial Analysis Openness Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_openness_index DataOpenrouterModels#min_openness_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_openness_index DataOpenrouterModels#min_openness_index}
   */
   readonly minOpennessIndex?: number;
   /**
   * Minimum completion (output) price in $/M tokens.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_output_price DataOpenrouterModels#min_output_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_output_price DataOpenrouterModels#min_output_price}
   */
   readonly minOutputPrice?: number;
   /**
   * Minimum prompt price in $/M tokens.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_price DataOpenrouterModels#min_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_price DataOpenrouterModels#min_price}
   */
   readonly minPrice?: number;
   /**
   * Minimum Artificial Analysis Strategy & Ops Index score (0-100); unscored models are excluded.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_strategy_and_ops_index DataOpenrouterModels#min_strategy_and_ops_index}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_strategy_and_ops_index DataOpenrouterModels#min_strategy_and_ops_index}
   */
   readonly minStrategyAndOpsIndex?: number;
   /**
   * Minimum tool-calling success rate, as a fraction in [0, 1] (e.g. 0.9 = 90% of requests finishing with a tool_calls finish reason).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#min_tool_success_rate DataOpenrouterModels#min_tool_success_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#min_tool_success_rate DataOpenrouterModels#min_tool_success_rate}
   */
   readonly minToolSuccessRate?: number;
   /**
   * Filter models by the organization that created the model. Comma-separated list of author slugs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#model_authors DataOpenrouterModels#model_authors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#model_authors DataOpenrouterModels#model_authors}
   */
   readonly modelAuthors?: string;
   /**
   * Filter models by output modality. Accepts a comma-separated list of modalities (text, image, embeddings, audio, video, rerank, decisions, speech, transcription) or "all" to include all models. Defaults to "text".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#output_modalities DataOpenrouterModels#output_modalities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#output_modalities DataOpenrouterModels#output_modalities}
   */
   readonly outputModalities?: string;
   /**
   * Filter models by hosting provider. Comma-separated list of provider names.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#providers DataOpenrouterModels#providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#providers DataOpenrouterModels#providers}
   */
   readonly providers?: string;
   /**
   * Free-text search by model name or slug.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#q DataOpenrouterModels#q}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#q DataOpenrouterModels#q}
   */
   readonly q?: string;
   /**
   * Filter to models with endpoints in the given data region ("eu" or "us"). must be one of ["eu", "us"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#region DataOpenrouterModels#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#region DataOpenrouterModels#region}
   */
   readonly region?: string;
   /**
-  * Sort the returned models server-side. Prefer this over fetching the full list and sorting client-side. Options: pricing-low-to-high, pricing-high-to-low (average prompt/completion price), context-high-to-low (context length), throughput-high-to-low, latency-low-to-high (recent median performance), most-popular, top-weekly (tokens processed in the last week), newest (creation date), <index>-high-to-low for each Artificial Analysis index (the coding and agentic sorts are deprecated: Artificial Analysis has retired those indexes, so they order by canonical slug and variant alone), design-arena-elo-high-to-low (best Design Arena ELO across arenas). Models without a score for the chosen benchmark are placed last. The decision sort ranks decision models, so pass output_modalities=decisions or all with it. When omitted, the existing default ordering is preserved. must be one of ["most-popular", "newest", "top-weekly", "pricing-low-to-high", "pricing-high-to-low", "context-high-to-low", "throughput-high-to-low", "latency-low-to-high", "intelligence-high-to-low", "coding-high-to-low", "agentic-high-to-low", "finance-and-accounting-high-to-low", "strategy-and-ops-high-to-low", "legal-high-to-low", "healthcare-and-medical-high-to-low", "engineering-high-to-low", "economics-high-to-low", "cyber-high-to-low", "openness-high-to-low", "multilingual-high-to-low", "decision-high-to-low", "design-arena-elo-high-to-low"]
+  * Sort the returned models server-side. Prefer this over fetching the full list and sorting client-side. Options: pricing-low-to-high, pricing-high-to-low (average prompt/completion price), context-high-to-low (context length), throughput-high-to-low, latency-low-to-high (recent median performance), most-popular, top-weekly (tokens processed in the last week), newest (creation date), <index>-high-to-low for each Artificial Analysis index (the coding and agentic sorts are deprecated: Artificial Analysis has retired those indexes, so they order by canonical slug and variant alone), design-arena-elo-high-to-low (best Design Arena ELO across arenas). Models without a score for the chosen benchmark are placed last. The decision sort ranks decision models, so pass output_modalities=decisions or all with it. When omitted, the existing default ordering is preserved. must be one of ["most-popular", "newest", "top-weekly", "pricing-low-to-high", "pricing-high-to-low", "context-high-to-low", "throughput-high-to-low", "latency-low-to-high", "intelligence-high-to-low", "coding-high-to-low", "agentic-high-to-low", "finance-and-accounting-high-to-low", "strategy-and-ops-high-to-low", "legal-high-to-low", "healthcare-and-medical-high-to-low", "engineering-high-to-low", "economics-high-to-low", "cyber-high-to-low", "openness-high-to-low", "multilingual-high-to-low", "decision-high-to-low", "coding-agent-high-to-low", "design-arena-elo-high-to-low"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#sort DataOpenrouterModels#sort}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#sort DataOpenrouterModels#sort}
   */
   readonly sort?: string;
   /**
   * Filter models by supported parameter (comma-separated)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#supported_parameters DataOpenrouterModels#supported_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#supported_parameters DataOpenrouterModels#supported_parameters}
   */
   readonly supportedParameters?: string;
   /**
   * Return results as RSS feed
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#use_rss DataOpenrouterModels#use_rss}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#use_rss DataOpenrouterModels#use_rss}
   */
   readonly useRss?: string;
   /**
   * Use chat links in RSS feed items
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#use_rss_chat_links DataOpenrouterModels#use_rss_chat_links}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#use_rss_chat_links DataOpenrouterModels#use_rss_chat_links}
   */
   readonly useRssChatLinks?: string;
   /**
-  * When set to "true", return only models with zero data retention endpoints. must be "true"
+  * Filter to models with zero data retention endpoints. "true" includes Safety Retention endpoints, which may keep safety-flagged prompts for abuse monitoring; "strict" excludes them. Combined with `region`, a single endpoint must be both ZDR and in that region. must be one of ["true", "strict"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#zdr DataOpenrouterModels#zdr}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#zdr DataOpenrouterModels#zdr}
   */
   readonly zdr?: string;
 }
@@ -493,6 +505,11 @@ export class DataOpenrouterModelsDataBenchmarksArtificialAnalysisOutputReference
   // agentic_index - computed: true, optional: false, required: false
   public get agenticIndex() {
     return this.getNumberAttribute('agentic_index');
+  }
+
+  // coding_agent_index - computed: true, optional: false, required: false
+  public get codingAgentIndex() {
+    return this.getNumberAttribute('coding_agent_index');
   }
 
   // coding_index - computed: true, optional: false, required: false
@@ -1222,6 +1239,11 @@ export class DataOpenrouterModelsDataReasoningOutputReference extends cdktf.Comp
     return this.getBooleanAttribute('mandatory');
   }
 
+  // persistent - computed: true, optional: false, required: false
+  public get persistent() {
+    return this.getBooleanAttribute('persistent');
+  }
+
   // supported_efforts - computed: true, optional: false, required: false
   public get supportedEfforts() {
     return this.getListAttribute('supported_efforts');
@@ -1541,7 +1563,7 @@ export class DataOpenrouterModelsLinksOutputReference extends cdktf.ComplexObjec
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models openrouter_models}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models openrouter_models}
 */
 export class DataOpenrouterModels extends cdktf.TerraformDataSource {
 
@@ -1557,7 +1579,7 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
   * Generates CDKTF code for importing a DataOpenrouterModels resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterModels to import
-  * @param importFromId The id of the existing DataOpenrouterModels that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterModels that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterModels to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -1569,7 +1591,7 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/models openrouter_models} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/models openrouter_models} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1580,7 +1602,7 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
       terraformResourceType: 'openrouter_models',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
@@ -1598,6 +1620,7 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
     this._inputModalities = config.inputModalities;
     this._maxAgeDays = config.maxAgeDays;
     this._maxAgenticIndex = config.maxAgenticIndex;
+    this._maxCodingAgentIndex = config.maxCodingAgentIndex;
     this._maxCodingIndex = config.maxCodingIndex;
     this._maxCyberIndex = config.maxCyberIndex;
     this._maxDecisionIndex = config.maxDecisionIndex;
@@ -1615,6 +1638,7 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
     this._maxToolSuccessRate = config.maxToolSuccessRate;
     this._minAgeDays = config.minAgeDays;
     this._minAgenticIndex = config.minAgenticIndex;
+    this._minCodingAgentIndex = config.minCodingAgentIndex;
     this._minCodingIndex = config.minCodingIndex;
     this._minCyberIndex = config.minCyberIndex;
     this._minDecisionIndex = config.minDecisionIndex;
@@ -1784,6 +1808,22 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
   // Temporarily expose input value. Use with caution.
   public get maxAgenticIndexInput() {
     return this._maxAgenticIndex;
+  }
+
+  // max_coding_agent_index - computed: false, optional: true, required: false
+  private _maxCodingAgentIndex?: number; 
+  public get maxCodingAgentIndex() {
+    return this.getNumberAttribute('max_coding_agent_index');
+  }
+  public set maxCodingAgentIndex(value: number) {
+    this._maxCodingAgentIndex = value;
+  }
+  public resetMaxCodingAgentIndex() {
+    this._maxCodingAgentIndex = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get maxCodingAgentIndexInput() {
+    return this._maxCodingAgentIndex;
   }
 
   // max_coding_index - computed: false, optional: true, required: false
@@ -2056,6 +2096,22 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
   // Temporarily expose input value. Use with caution.
   public get minAgenticIndexInput() {
     return this._minAgenticIndex;
+  }
+
+  // min_coding_agent_index - computed: false, optional: true, required: false
+  private _minCodingAgentIndex?: number; 
+  public get minCodingAgentIndex() {
+    return this.getNumberAttribute('min_coding_agent_index');
+  }
+  public set minCodingAgentIndex(value: number) {
+    this._minCodingAgentIndex = value;
+  }
+  public resetMinCodingAgentIndex() {
+    this._minCodingAgentIndex = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get minCodingAgentIndexInput() {
+    return this._minCodingAgentIndex;
   }
 
   // min_coding_index - computed: false, optional: true, required: false
@@ -2477,6 +2533,7 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
       input_modalities: cdktf.stringToTerraform(this._inputModalities),
       max_age_days: cdktf.numberToTerraform(this._maxAgeDays),
       max_agentic_index: cdktf.numberToTerraform(this._maxAgenticIndex),
+      max_coding_agent_index: cdktf.numberToTerraform(this._maxCodingAgentIndex),
       max_coding_index: cdktf.numberToTerraform(this._maxCodingIndex),
       max_cyber_index: cdktf.numberToTerraform(this._maxCyberIndex),
       max_decision_index: cdktf.numberToTerraform(this._maxDecisionIndex),
@@ -2494,6 +2551,7 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
       max_tool_success_rate: cdktf.numberToTerraform(this._maxToolSuccessRate),
       min_age_days: cdktf.numberToTerraform(this._minAgeDays),
       min_agentic_index: cdktf.numberToTerraform(this._minAgenticIndex),
+      min_coding_agent_index: cdktf.numberToTerraform(this._minCodingAgentIndex),
       min_coding_index: cdktf.numberToTerraform(this._minCodingIndex),
       min_cyber_index: cdktf.numberToTerraform(this._minCyberIndex),
       min_decision_index: cdktf.numberToTerraform(this._minDecisionIndex),
@@ -2568,6 +2626,12 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
       },
       max_agentic_index: {
         value: cdktf.numberToHclTerraform(this._maxAgenticIndex),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "number",
+      },
+      max_coding_agent_index: {
+        value: cdktf.numberToHclTerraform(this._maxCodingAgentIndex),
         isBlock: false,
         type: "simple",
         storageClassType: "number",
@@ -2670,6 +2734,12 @@ export class DataOpenrouterModels extends cdktf.TerraformDataSource {
       },
       min_agentic_index: {
         value: cdktf.numberToHclTerraform(this._minAgenticIndex),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "number",
+      },
+      min_coding_agent_index: {
+        value: cdktf.numberToHclTerraform(this._minCodingAgentIndex),
         isBlock: false,
         type: "simple",
         storageClassType: "number",

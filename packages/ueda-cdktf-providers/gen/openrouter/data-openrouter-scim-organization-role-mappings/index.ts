@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/scim_organization_role_mappings
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/scim_organization_role_mappings
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -115,7 +115,7 @@ export class DataOpenrouterScimOrganizationRoleMappingsDataList extends cdktf.Co
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/scim_organization_role_mappings openrouter_scim_organization_role_mappings}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/scim_organization_role_mappings openrouter_scim_organization_role_mappings}
 */
 export class DataOpenrouterScimOrganizationRoleMappings extends cdktf.TerraformDataSource {
 
@@ -131,7 +131,7 @@ export class DataOpenrouterScimOrganizationRoleMappings extends cdktf.TerraformD
   * Generates CDKTF code for importing a DataOpenrouterScimOrganizationRoleMappings resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterScimOrganizationRoleMappings to import
-  * @param importFromId The id of the existing DataOpenrouterScimOrganizationRoleMappings that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/scim_organization_role_mappings#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterScimOrganizationRoleMappings that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/scim_organization_role_mappings#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterScimOrganizationRoleMappings to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -143,7 +143,7 @@ export class DataOpenrouterScimOrganizationRoleMappings extends cdktf.TerraformD
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/scim_organization_role_mappings openrouter_scim_organization_role_mappings} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/scim_organization_role_mappings openrouter_scim_organization_role_mappings} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -154,7 +154,7 @@ export class DataOpenrouterScimOrganizationRoleMappings extends cdktf.TerraformD
       terraformResourceType: 'openrouter_scim_organization_role_mappings',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

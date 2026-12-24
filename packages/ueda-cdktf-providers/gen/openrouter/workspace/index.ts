@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,85 +10,154 @@ export interface WorkspaceConfig extends cdktf.TerraformMetaArguments {
   /**
   * Required to delete the default workspace. Deleting it permanently disables the account’s unscoped inference API keys (management/provisioning keys are retained) and its budgets, guardrails, classifiers, and broadcast destinations. Ignored for non-default workspaces. must be one of ["true", "false"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#confirm_default_workspace_deletion Workspace#confirm_default_workspace_deletion}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#confirm_default_workspace_deletion Workspace#confirm_default_workspace_deletion}
   */
   readonly confirmDefaultWorkspaceDeletion?: string;
   /**
   * Default image model for this workspace
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#default_image_model Workspace#default_image_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#default_image_model Workspace#default_image_model}
   */
   readonly defaultImageModel?: string;
   /**
   * Default provider sort preference (price, throughput, latency, exacto)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#default_provider_sort Workspace#default_provider_sort}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#default_provider_sort Workspace#default_provider_sort}
   */
   readonly defaultProviderSort?: string;
   /**
   * Default text model for this workspace
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#default_text_model Workspace#default_text_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#default_text_model Workspace#default_text_model}
   */
   readonly defaultTextModel?: string;
   /**
   * Description of the workspace
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#description Workspace#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#description Workspace#description}
   */
   readonly description?: string;
   /**
   * OpenRouter server tools that requests in this workspace may not invoke. Requests naming a disabled tool are rejected with 403. An empty array or null clears the list.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#disabled_server_tools Workspace#disabled_server_tools}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#disabled_server_tools Workspace#disabled_server_tools}
   */
   readonly disabledServerTools?: string[];
   /**
   * Optional array of API key IDs to filter I/O logging. Read-only for management keys: any value other than the default returns 403. Change it in the OpenRouter dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#io_logging_api_key_ids Workspace#io_logging_api_key_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#io_logging_api_key_ids Workspace#io_logging_api_key_ids}
   */
   readonly ioLoggingApiKeyIds?: number[];
   /**
   * Sampling rate for I/O logging (0.0001-1). Read-only for management keys: any value other than the default returns 403. Change it in the OpenRouter dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#io_logging_sampling_rate Workspace#io_logging_sampling_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#io_logging_sampling_rate Workspace#io_logging_sampling_rate}
   */
   readonly ioLoggingSamplingRate?: number;
   /**
   * Whether data discount logging is enabled. Read-only for management keys: any value other than the default returns 403. Change it in the OpenRouter dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#is_data_discount_logging_enabled Workspace#is_data_discount_logging_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#is_data_discount_logging_enabled Workspace#is_data_discount_logging_enabled}
   */
   readonly isDataDiscountLoggingEnabled?: boolean | cdktf.IResolvable;
   /**
   * Whether broadcast is enabled
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#is_observability_broadcast_enabled Workspace#is_observability_broadcast_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#is_observability_broadcast_enabled Workspace#is_observability_broadcast_enabled}
   */
   readonly isObservabilityBroadcastEnabled?: boolean | cdktf.IResolvable;
   /**
   * Whether private logging is enabled. Read-only for management keys: any value other than the default returns 403. Change it in the OpenRouter dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#is_observability_io_logging_enabled Workspace#is_observability_io_logging_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#is_observability_io_logging_enabled Workspace#is_observability_io_logging_enabled}
   */
   readonly isObservabilityIoLoggingEnabled?: boolean | cdktf.IResolvable;
   /**
   * Name for the new workspace
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#name Workspace#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#name Workspace#name}
   */
   readonly name: string;
   /**
   * URL-friendly slug (lowercase alphanumeric segments separated by single hyphens, no leading/trailing hyphens)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#slug Workspace#slug}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#slug Workspace#slug}
   */
   readonly slug: string;
 }
+export interface WorkspaceApiKeyTagPolicy {
+}
+
+export function workspaceApiKeyTagPolicyToTerraform(struct?: WorkspaceApiKeyTagPolicy): any {
+  if (!cdktf.canInspect(struct) || cdktf.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktf.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
+  }
+  return {
+  }
+}
+
+
+export function workspaceApiKeyTagPolicyToHclTerraform(struct?: WorkspaceApiKeyTagPolicy): any {
+  if (!cdktf.canInspect(struct) || cdktf.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktf.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class WorkspaceApiKeyTagPolicyOutputReference extends cdktf.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktf.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): WorkspaceApiKeyTagPolicy | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: WorkspaceApiKeyTagPolicy | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // effective_required_tag_keys - computed: true, optional: false, required: false
+  public get effectiveRequiredTagKeys() {
+    return this.getListAttribute('effective_required_tag_keys');
+  }
+
+  // is_admin_defined_keys_only - computed: true, optional: false, required: false
+  public get isAdminDefinedKeysOnly() {
+    return this.getBooleanAttribute('is_admin_defined_keys_only');
+  }
+
+  // is_tags_required_on_new_keys - computed: true, optional: false, required: false
+  public get isTagsRequiredOnNewKeys() {
+    return this.getBooleanAttribute('is_tags_required_on_new_keys');
+  }
+
+  // required_tag_keys - computed: true, optional: false, required: false
+  public get requiredTagKeys() {
+    return this.getListAttribute('required_tag_keys');
+  }
+}
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace openrouter_workspace}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace openrouter_workspace}
 */
 export class Workspace extends cdktf.TerraformResource {
 
@@ -104,7 +173,7 @@ export class Workspace extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a Workspace resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Workspace to import
-  * @param importFromId The id of the existing Workspace that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Workspace that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Workspace to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -116,7 +185,7 @@ export class Workspace extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/workspace openrouter_workspace} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace openrouter_workspace} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -127,7 +196,7 @@ export class Workspace extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_workspace',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
@@ -155,6 +224,12 @@ export class Workspace extends cdktf.TerraformResource {
   // ==========
   // ATTRIBUTES
   // ==========
+
+  // api_key_tag_policy - computed: true, optional: false, required: false
+  private _apiKeyTagPolicy = new WorkspaceApiKeyTagPolicyOutputReference(this, "api_key_tag_policy");
+  public get apiKeyTagPolicy() {
+    return this._apiKeyTagPolicy;
+  }
 
   // confirm_default_workspace_deletion - computed: false, optional: true, required: false
   private _confirmDefaultWorkspaceDeletion?: string; 
@@ -368,6 +443,11 @@ export class Workspace extends cdktf.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get nameInput() {
     return this._name;
+  }
+
+  // shadow_api_key_hash - computed: true, optional: false, required: false
+  public get shadowApiKeyHash() {
+    return this.getStringAttribute('shadow_api_key_hash');
   }
 
   // slug - computed: false, optional: false, required: true

@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,37 +10,37 @@ export interface GuardrailPolicyScimGroupAssignmentConfig extends cdktf.Terrafor
   /**
   * ID of the budget guardrail policy (`openrouter_guardrail_policy_budget`) to attach to this SCIM group mapping. Omit or set to `null` to clear.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment#budget GuardrailPolicyScimGroupAssignment#budget}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment#budget GuardrailPolicyScimGroupAssignment#budget}
   */
   readonly budget?: string;
   /**
   * ID of the SCIM group mapping (`openrouter_scim_group_mapping.example.id`). Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment#mapping_id GuardrailPolicyScimGroupAssignment#mapping_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment#mapping_id GuardrailPolicyScimGroupAssignment#mapping_id}
   */
   readonly mappingId: string;
   /**
   * ID of the model availability guardrail policy (`openrouter_guardrail_policy_model_availability`) to attach to this SCIM group mapping. Omit or set to `null` to clear.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment#model_availability GuardrailPolicyScimGroupAssignment#model_availability}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment#model_availability GuardrailPolicyScimGroupAssignment#model_availability}
   */
   readonly modelAvailability?: string;
   /**
   * ID of the moderation guardrail policy (`openrouter_guardrail_policy_moderation`) to attach to this SCIM group mapping. Omit or set to `null` to clear.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment#moderation GuardrailPolicyScimGroupAssignment#moderation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment#moderation GuardrailPolicyScimGroupAssignment#moderation}
   */
   readonly moderation?: string;
   /**
-  * ID of the capacity (`rate_limit`) guardrail policy to attach to this SCIM group mapping. Enterprise private beta feature that also requires capacity policies to be enabled for the organization (a custom plan); the API answers `403` otherwise. Only sent when configured or when clearing a previously set value.
+  * ID of the capacity (`rate_limit`) guardrail policy to attach to this SCIM group mapping. Enterprise private beta feature that also requires capacity policies to be enabled for the organization (included with the Enterprise plan); the API answers `403` otherwise. Only sent when configured or when clearing a previously set value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment#rate_limit GuardrailPolicyScimGroupAssignment#rate_limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment#rate_limit GuardrailPolicyScimGroupAssignment#rate_limit}
   */
   readonly rateLimit?: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment}
 */
 export class GuardrailPolicyScimGroupAssignment extends cdktf.TerraformResource {
 
@@ -56,7 +56,7 @@ export class GuardrailPolicyScimGroupAssignment extends cdktf.TerraformResource 
   * Generates CDKTF code for importing a GuardrailPolicyScimGroupAssignment resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuardrailPolicyScimGroupAssignment to import
-  * @param importFromId The id of the existing GuardrailPolicyScimGroupAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuardrailPolicyScimGroupAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuardrailPolicyScimGroupAssignment to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -68,7 +68,7 @@ export class GuardrailPolicyScimGroupAssignment extends cdktf.TerraformResource 
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -79,7 +79,7 @@ export class GuardrailPolicyScimGroupAssignment extends cdktf.TerraformResource 
       terraformResourceType: 'openrouter_guardrail_policy_scim_group_assignment',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,59 +10,59 @@ export interface GuardrailPolicyModerationConfig extends cdktf.TerraformMetaArgu
   /**
   * API key hashes
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#api_key_hashes GuardrailPolicyModeration#api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#api_key_hashes GuardrailPolicyModeration#api_key_hashes}
   */
   readonly apiKeyHashes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#config GuardrailPolicyModeration#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#config GuardrailPolicyModeration#config}
   */
   readonly config: GuardrailPolicyModerationConfigA;
   /**
   * Make this the workspace default for its policy type. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#is_workspace_default GuardrailPolicyModeration#is_workspace_default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#is_workspace_default GuardrailPolicyModeration#is_workspace_default}
   */
   readonly isWorkspaceDefault?: boolean | cdktf.IResolvable;
   /**
   * Organization member user IDs
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#member_ids GuardrailPolicyModeration#member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#member_ids GuardrailPolicyModeration#member_ids}
   */
   readonly memberIds?: string[];
   /**
   * When creating a new workspace default, also move the replaced default policy's explicit member and API key assignments onto this policy. Defaults to `false`. Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#move_existing_assignments GuardrailPolicyModeration#move_existing_assignments}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#move_existing_assignments GuardrailPolicyModeration#move_existing_assignments}
   */
   readonly moveExistingAssignments?: boolean | cdktf.IResolvable;
   /**
   * Policy name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
   */
   readonly name: string;
   /**
   * API keys that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#opted_out_api_key_hashes GuardrailPolicyModeration#opted_out_api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#opted_out_api_key_hashes GuardrailPolicyModeration#opted_out_api_key_hashes}
   */
   readonly optedOutApiKeyHashes?: string[];
   /**
   * Members that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#opted_out_member_ids GuardrailPolicyModeration#opted_out_member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#opted_out_member_ids GuardrailPolicyModeration#opted_out_member_ids}
   */
   readonly optedOutMemberIds?: string[];
   /**
   * must be "moderation"; Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#policy_type GuardrailPolicyModeration#policy_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#policy_type GuardrailPolicyModeration#policy_type}
   */
   readonly policyType: string;
   /**
   * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#workspace_id GuardrailPolicyModeration#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#workspace_id GuardrailPolicyModeration#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -70,7 +70,7 @@ export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeAl
   /**
   * Stable id, unique within its source; reported as the deciding rule when it fires. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#id GuardrailPolicyModeration#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#id GuardrailPolicyModeration#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -79,19 +79,19 @@ export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeAl
   /**
   * What the rule matches, written for the classifier. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#instructions GuardrailPolicyModeration#instructions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#instructions GuardrailPolicyModeration#instructions}
   */
   readonly instructions?: string;
   /**
   * Display name shown in verdict explanations; defaults to the id.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
   */
   readonly name?: string;
   /**
   * Probability at or above which the rule counts as matched. Defaults to 0.6 for hard-deny and soft-deny rules and 0.7 for allow rules (an exception needs stronger evidence to clear a matched soft deny).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#threshold GuardrailPolicyModeration#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#threshold GuardrailPolicyModeration#threshold}
   */
   readonly threshold?: number;
 }
@@ -272,11 +272,11 @@ export class GuardrailPolicyModerationConfigArmorClassifierContextAutoModeAllowA
 }
 export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeAllow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#armor_rule GuardrailPolicyModeration#armor_rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#armor_rule GuardrailPolicyModeration#armor_rule}
   */
   readonly armorRule?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeAllowArmorRule;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
   */
   readonly str?: string;
 }
@@ -423,13 +423,13 @@ export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeEn
   /**
   * Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
   */
   readonly name?: string;
   /**
   * Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#value GuardrailPolicyModeration#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#value GuardrailPolicyModeration#value}
   */
   readonly value?: string;
 }
@@ -552,11 +552,11 @@ export class GuardrailPolicyModerationConfigArmorClassifierContextAutoModeEnviro
 }
 export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeEnvironment {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#armor_environment_entry GuardrailPolicyModeration#armor_environment_entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#armor_environment_entry GuardrailPolicyModeration#armor_environment_entry}
   */
   readonly armorEnvironmentEntry?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeEnvironmentArmorEnvironmentEntry;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
   */
   readonly str?: string;
 }
@@ -703,7 +703,7 @@ export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeHa
   /**
   * Stable id, unique within its source; reported as the deciding rule when it fires. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#id GuardrailPolicyModeration#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#id GuardrailPolicyModeration#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -712,19 +712,19 @@ export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeHa
   /**
   * What the rule matches, written for the classifier. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#instructions GuardrailPolicyModeration#instructions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#instructions GuardrailPolicyModeration#instructions}
   */
   readonly instructions?: string;
   /**
   * Display name shown in verdict explanations; defaults to the id.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
   */
   readonly name?: string;
   /**
   * Probability at or above which the rule counts as matched. Defaults to 0.6 for hard-deny and soft-deny rules and 0.7 for allow rules (an exception needs stronger evidence to clear a matched soft deny).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#threshold GuardrailPolicyModeration#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#threshold GuardrailPolicyModeration#threshold}
   */
   readonly threshold?: number;
 }
@@ -905,11 +905,11 @@ export class GuardrailPolicyModerationConfigArmorClassifierContextAutoModeHardDe
 }
 export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeHardDeny {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#armor_rule GuardrailPolicyModeration#armor_rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#armor_rule GuardrailPolicyModeration#armor_rule}
   */
   readonly armorRule?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeHardDenyArmorRule;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
   */
   readonly str?: string;
 }
@@ -1056,7 +1056,7 @@ export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeSo
   /**
   * Stable id, unique within its source; reported as the deciding rule when it fires. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#id GuardrailPolicyModeration#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#id GuardrailPolicyModeration#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1065,19 +1065,19 @@ export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeSo
   /**
   * What the rule matches, written for the classifier. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#instructions GuardrailPolicyModeration#instructions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#instructions GuardrailPolicyModeration#instructions}
   */
   readonly instructions?: string;
   /**
   * Display name shown in verdict explanations; defaults to the id.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
   */
   readonly name?: string;
   /**
   * Probability at or above which the rule counts as matched. Defaults to 0.6 for hard-deny and soft-deny rules and 0.7 for allow rules (an exception needs stronger evidence to clear a matched soft deny).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#threshold GuardrailPolicyModeration#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#threshold GuardrailPolicyModeration#threshold}
   */
   readonly threshold?: number;
 }
@@ -1258,11 +1258,11 @@ export class GuardrailPolicyModerationConfigArmorClassifierContextAutoModeSoftDe
 }
 export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoModeSoftDeny {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#armor_rule GuardrailPolicyModeration#armor_rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#armor_rule GuardrailPolicyModeration#armor_rule}
   */
   readonly armorRule?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeSoftDenyArmorRule;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#str GuardrailPolicyModeration#str}
   */
   readonly str?: string;
 }
@@ -1407,19 +1407,19 @@ export class GuardrailPolicyModerationConfigArmorClassifierContextAutoModeSoftDe
 }
 export interface GuardrailPolicyModerationConfigArmorClassifierContextAutoMode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#allow GuardrailPolicyModeration#allow}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#allow GuardrailPolicyModeration#allow}
   */
   readonly allow?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeAllow[] | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#environment GuardrailPolicyModeration#environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#environment GuardrailPolicyModeration#environment}
   */
   readonly environment?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeEnvironment[] | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#hard_deny GuardrailPolicyModeration#hard_deny}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#hard_deny GuardrailPolicyModeration#hard_deny}
   */
   readonly hardDeny?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeHardDeny[] | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#soft_deny GuardrailPolicyModeration#soft_deny}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#soft_deny GuardrailPolicyModeration#soft_deny}
   */
   readonly softDeny?: GuardrailPolicyModerationConfigArmorClassifierContextAutoModeSoftDeny[] | cdktf.IResolvable;
 }
@@ -1600,17 +1600,17 @@ export class GuardrailPolicyModerationConfigArmorClassifierContextAutoModeOutput
 }
 export interface GuardrailPolicyModerationConfigArmorClassifierContext {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#additional_properties GuardrailPolicyModeration#additional_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#additional_properties GuardrailPolicyModeration#additional_properties}
   */
   readonly additionalProperties?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#auto_mode GuardrailPolicyModeration#auto_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#auto_mode GuardrailPolicyModeration#auto_mode}
   */
   readonly autoMode?: GuardrailPolicyModerationConfigArmorClassifierContextAutoMode;
   /**
   * Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#v GuardrailPolicyModeration#v}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#v GuardrailPolicyModeration#v}
   */
   readonly v?: number;
 }
@@ -1764,25 +1764,25 @@ export interface GuardrailPolicyModerationConfigArmor {
   /**
   * The Armor context: Claude Code's `classifier_context` (v1), with `auto_mode.{hard_deny,soft_deny,allow}` rules as strings or `{ id, instructions, threshold? }` objects and `auto_mode.environment` entries as `"Name: value"` strings or `{ name, value }` objects. `threshold` applies when Armor evaluates; when the provider evaluates natively (Anthropic dangerous-tool-use beta) rules are judged at the provider's own boundary.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#classifier_context GuardrailPolicyModeration#classifier_context}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#classifier_context GuardrailPolicyModeration#classifier_context}
   */
   readonly classifierContext?: GuardrailPolicyModerationConfigArmorClassifierContext;
   /**
   * `enforce` withholds blocked calls; `audit` evaluates and reports the same verdicts without withholding any calls, regardless of `on_error`. Default `enforce`. must be one of ["enforce", "audit"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#mode GuardrailPolicyModeration#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#mode GuardrailPolicyModeration#mode}
   */
   readonly mode?: string;
   /**
   * When the classifier cannot answer (timeout, upstream error, context too long) the call is reported `unavailable`; `block` rejects it and `log` releases it. Default `block`. must be one of ["log", "block"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#on_error GuardrailPolicyModeration#on_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#on_error GuardrailPolicyModeration#on_error}
   */
   readonly onError?: string;
   /**
   * Prepend Claude Code's built-in auto-mode rule set (1 hard-deny, 72 soft-deny, 17 allow, 21 environment slots) ahead of every configured rule. Defaults to true on the Anthropic Messages API and false elsewhere.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#use_cc_style_default_rules GuardrailPolicyModeration#use_cc_style_default_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#use_cc_style_default_rules GuardrailPolicyModeration#use_cc_style_default_rules}
   */
   readonly useCcStyleDefaultRules?: boolean | cdktf.IResolvable;
 }
@@ -1965,23 +1965,23 @@ export interface GuardrailPolicyModerationConfigContentFilterBuiltins {
   /**
   * Not Null; must be one of ["redact", "block", "flag"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#action GuardrailPolicyModeration#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#action GuardrailPolicyModeration#action}
   */
   readonly action?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#label GuardrailPolicyModeration#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#label GuardrailPolicyModeration#label}
   */
   readonly label?: string;
   /**
   * must be one of ["user_only", "all_messages"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#scan_scope GuardrailPolicyModeration#scan_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#scan_scope GuardrailPolicyModeration#scan_scope}
   */
   readonly scanScope?: string;
   /**
   * Not Null; must be one of ["email", "phone", "ssn", "credit-card", "ip-address", "secrets", "person-name", "address", "regex-prompt-injection"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#slug GuardrailPolicyModeration#slug}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#slug GuardrailPolicyModeration#slug}
   */
   readonly slug?: string;
 }
@@ -2186,17 +2186,21 @@ export interface GuardrailPolicyModerationConfigContentFilters {
   /**
   * Not Null; must be one of ["redact", "block", "flag"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#action GuardrailPolicyModeration#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#action GuardrailPolicyModeration#action}
   */
   readonly action?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#label GuardrailPolicyModeration#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#label GuardrailPolicyModeration#label}
   */
   readonly label?: string;
   /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#name GuardrailPolicyModeration#name}
+  */
+  readonly name?: string;
+  /**
   * Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#pattern GuardrailPolicyModeration#pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#pattern GuardrailPolicyModeration#pattern}
   */
   readonly pattern?: string;
 }
@@ -2209,6 +2213,7 @@ export function guardrailPolicyModerationConfigContentFiltersToTerraform(struct?
   return {
     action: cdktf.stringToTerraform(struct!.action),
     label: cdktf.stringToTerraform(struct!.label),
+    name: cdktf.stringToTerraform(struct!.name),
     pattern: cdktf.stringToTerraform(struct!.pattern),
   }
 }
@@ -2228,6 +2233,12 @@ export function guardrailPolicyModerationConfigContentFiltersToHclTerraform(stru
     },
     label: {
       value: cdktf.stringToHclTerraform(struct!.label),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktf.stringToHclTerraform(struct!.name),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -2272,6 +2283,10 @@ export class GuardrailPolicyModerationConfigContentFiltersOutputReference extend
       hasAnyValues = true;
       internalValueResult.label = this._label;
     }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
     if (this._pattern !== undefined) {
       hasAnyValues = true;
       internalValueResult.pattern = this._pattern;
@@ -2285,6 +2300,7 @@ export class GuardrailPolicyModerationConfigContentFiltersOutputReference extend
       this.resolvableValue = undefined;
       this._action = undefined;
       this._label = undefined;
+      this._name = undefined;
       this._pattern = undefined;
     }
     else if (cdktf.Tokenization.isResolvable(value)) {
@@ -2296,6 +2312,7 @@ export class GuardrailPolicyModerationConfigContentFiltersOutputReference extend
       this.resolvableValue = undefined;
       this._action = value.action;
       this._label = value.label;
+      this._name = value.name;
       this._pattern = value.pattern;
     }
   }
@@ -2330,6 +2347,22 @@ export class GuardrailPolicyModerationConfigContentFiltersOutputReference extend
   // Temporarily expose input value. Use with caution.
   public get labelInput() {
     return this._label;
+  }
+
+  // name - computed: true, optional: true, required: false
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  public resetName() {
+    this._name = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
   }
 
   // pattern - computed: true, optional: true, required: false
@@ -2370,49 +2403,49 @@ export class GuardrailPolicyModerationConfigContentFiltersList extends cdktf.Com
 }
 export interface GuardrailPolicyModerationConfigA {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#armor GuardrailPolicyModeration#armor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#armor GuardrailPolicyModeration#armor}
   */
   readonly armor?: GuardrailPolicyModerationConfigArmor;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#broadcast_model_armor_flagged_requests GuardrailPolicyModeration#broadcast_model_armor_flagged_requests}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#broadcast_model_armor_flagged_requests GuardrailPolicyModeration#broadcast_model_armor_flagged_requests}
   */
   readonly broadcastModelArmorFlaggedRequests?: boolean | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#content_filter_builtins GuardrailPolicyModeration#content_filter_builtins}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#content_filter_builtins GuardrailPolicyModeration#content_filter_builtins}
   */
   readonly contentFilterBuiltins?: GuardrailPolicyModerationConfigContentFilterBuiltins[] | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#content_filters GuardrailPolicyModeration#content_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#content_filters GuardrailPolicyModeration#content_filters}
   */
   readonly contentFilters?: GuardrailPolicyModerationConfigContentFilters[] | cdktf.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#enable_model_armor_injection_protection GuardrailPolicyModeration#enable_model_armor_injection_protection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#enable_model_armor_injection_protection GuardrailPolicyModeration#enable_model_armor_injection_protection}
   */
   readonly enableModelArmorInjectionProtection?: boolean | cdktf.IResolvable;
   /**
   * must be one of ["block", "flag"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#lakera_injection_protection_mode GuardrailPolicyModeration#lakera_injection_protection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#lakera_injection_protection_mode GuardrailPolicyModeration#lakera_injection_protection_mode}
   */
   readonly lakeraInjectionProtectionMode?: string;
   /**
   * must be one of ["low", "medium", "high"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#model_armor_injection_confidence_level GuardrailPolicyModeration#model_armor_injection_confidence_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#model_armor_injection_confidence_level GuardrailPolicyModeration#model_armor_injection_confidence_level}
   */
   readonly modelArmorInjectionConfidenceLevel?: string;
   /**
   * must be one of ["block", "flag"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#model_armor_injection_protection_mode GuardrailPolicyModeration#model_armor_injection_protection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#model_armor_injection_protection_mode GuardrailPolicyModeration#model_armor_injection_protection_mode}
   */
   readonly modelArmorInjectionProtectionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#platform_image_moderated_providers GuardrailPolicyModeration#platform_image_moderated_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#platform_image_moderated_providers GuardrailPolicyModeration#platform_image_moderated_providers}
   */
   readonly platformImageModeratedProviders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#platform_moderated_providers GuardrailPolicyModeration#platform_moderated_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#platform_moderated_providers GuardrailPolicyModeration#platform_moderated_providers}
   */
   readonly platformModeratedProviders?: string[];
 }
@@ -2767,7 +2800,7 @@ export class GuardrailPolicyModerationConfigAOutputReference extends cdktf.Compl
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation openrouter_guardrail_policy_moderation}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation openrouter_guardrail_policy_moderation}
 */
 export class GuardrailPolicyModeration extends cdktf.TerraformResource {
 
@@ -2783,7 +2816,7 @@ export class GuardrailPolicyModeration extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a GuardrailPolicyModeration resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuardrailPolicyModeration to import
-  * @param importFromId The id of the existing GuardrailPolicyModeration that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuardrailPolicyModeration that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuardrailPolicyModeration to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -2795,7 +2828,7 @@ export class GuardrailPolicyModeration extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_moderation openrouter_guardrail_policy_moderation} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_moderation openrouter_guardrail_policy_moderation} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2806,7 +2839,7 @@ export class GuardrailPolicyModeration extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_guardrail_policy_moderation',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

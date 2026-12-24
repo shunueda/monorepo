@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/workspaces
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -7,6 +7,75 @@ import * as cdktf from 'cdktf';
 // Configuration
 
 export interface DataOpenrouterWorkspacesConfig extends cdktf.TerraformMetaArguments {
+}
+export interface DataOpenrouterWorkspacesDataApiKeyTagPolicy {
+}
+
+export function dataOpenrouterWorkspacesDataApiKeyTagPolicyToTerraform(struct?: DataOpenrouterWorkspacesDataApiKeyTagPolicy): any {
+  if (!cdktf.canInspect(struct) || cdktf.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktf.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
+  }
+  return {
+  }
+}
+
+
+export function dataOpenrouterWorkspacesDataApiKeyTagPolicyToHclTerraform(struct?: DataOpenrouterWorkspacesDataApiKeyTagPolicy): any {
+  if (!cdktf.canInspect(struct) || cdktf.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktf.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdk.tf/complex-object-as-configuration");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataOpenrouterWorkspacesDataApiKeyTagPolicyOutputReference extends cdktf.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktf.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataOpenrouterWorkspacesDataApiKeyTagPolicy | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataOpenrouterWorkspacesDataApiKeyTagPolicy | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // effective_required_tag_keys - computed: true, optional: false, required: false
+  public get effectiveRequiredTagKeys() {
+    return this.getListAttribute('effective_required_tag_keys');
+  }
+
+  // is_admin_defined_keys_only - computed: true, optional: false, required: false
+  public get isAdminDefinedKeysOnly() {
+    return this.getBooleanAttribute('is_admin_defined_keys_only');
+  }
+
+  // is_tags_required_on_new_keys - computed: true, optional: false, required: false
+  public get isTagsRequiredOnNewKeys() {
+    return this.getBooleanAttribute('is_tags_required_on_new_keys');
+  }
+
+  // required_tag_keys - computed: true, optional: false, required: false
+  public get requiredTagKeys() {
+    return this.getListAttribute('required_tag_keys');
+  }
 }
 export interface DataOpenrouterWorkspacesData {
 }
@@ -57,6 +126,12 @@ export class DataOpenrouterWorkspacesDataOutputReference extends cdktf.ComplexOb
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
     }
+  }
+
+  // api_key_tag_policy - computed: true, optional: false, required: false
+  private _apiKeyTagPolicy = new DataOpenrouterWorkspacesDataApiKeyTagPolicyOutputReference(this, "api_key_tag_policy");
+  public get apiKeyTagPolicy() {
+    return this._apiKeyTagPolicy;
   }
 
   // created_at - computed: true, optional: false, required: false
@@ -139,6 +214,11 @@ export class DataOpenrouterWorkspacesDataOutputReference extends cdktf.ComplexOb
     return this.getStringAttribute('name');
   }
 
+  // shadow_api_key_hash - computed: true, optional: false, required: false
+  public get shadowApiKeyHash() {
+    return this.getStringAttribute('shadow_api_key_hash');
+  }
+
   // slug - computed: true, optional: false, required: false
   public get slug() {
     return this.getStringAttribute('slug');
@@ -170,7 +250,7 @@ export class DataOpenrouterWorkspacesDataList extends cdktf.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/workspaces openrouter_workspaces}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces openrouter_workspaces}
 */
 export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
 
@@ -186,7 +266,7 @@ export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
   * Generates CDKTF code for importing a DataOpenrouterWorkspaces resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterWorkspaces to import
-  * @param importFromId The id of the existing DataOpenrouterWorkspaces that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/workspaces#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterWorkspaces that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterWorkspaces to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -198,7 +278,7 @@ export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/workspaces openrouter_workspaces} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces openrouter_workspaces} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -209,7 +289,7 @@ export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
       terraformResourceType: 'openrouter_workspaces',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

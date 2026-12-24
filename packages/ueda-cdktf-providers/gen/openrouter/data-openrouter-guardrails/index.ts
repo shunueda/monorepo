@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrails
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrails
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,7 +10,7 @@ export interface DataOpenrouterGuardrailsConfig extends cdktf.TerraformMetaArgum
   /**
   * Filter guardrails by workspace ID. When omitted, an organization management key gets guardrails in the default workspace and a workspace-scoped key gets guardrails in its own workspace. A workspace-scoped key gets 403 for any other workspace.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrails#workspace_id DataOpenrouterGuardrails#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrails#workspace_id DataOpenrouterGuardrails#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -170,6 +170,11 @@ export class DataOpenrouterGuardrailsDataContentFiltersOutputReference extends c
     return this.getStringAttribute('label');
   }
 
+  // name - computed: true, optional: false, required: false
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+
   // pattern - computed: true, optional: false, required: false
   public get pattern() {
     return this.getStringAttribute('pattern');
@@ -322,6 +327,11 @@ export class DataOpenrouterGuardrailsDataOutputReference extends cdktf.ComplexOb
     return this.getBooleanAttribute('enforce_first_party_harness_models');
   }
 
+  // enforce_verified_zdr - computed: true, optional: false, required: false
+  public get enforceVerifiedZdr() {
+    return this.getBooleanAttribute('enforce_verified_zdr');
+  }
+
   // enforce_zdr - computed: true, optional: false, required: false
   public get enforceZdr() {
     return this.getBooleanAttribute('enforce_zdr');
@@ -418,7 +428,7 @@ export class DataOpenrouterGuardrailsDataList extends cdktf.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrails openrouter_guardrails}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrails openrouter_guardrails}
 */
 export class DataOpenrouterGuardrails extends cdktf.TerraformDataSource {
 
@@ -434,7 +444,7 @@ export class DataOpenrouterGuardrails extends cdktf.TerraformDataSource {
   * Generates CDKTF code for importing a DataOpenrouterGuardrails resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterGuardrails to import
-  * @param importFromId The id of the existing DataOpenrouterGuardrails that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrails#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterGuardrails that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrails#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterGuardrails to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -446,7 +456,7 @@ export class DataOpenrouterGuardrails extends cdktf.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrails openrouter_guardrails} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrails openrouter_guardrails} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -457,7 +467,7 @@ export class DataOpenrouterGuardrails extends cdktf.TerraformDataSource {
       terraformResourceType: 'openrouter_guardrails',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

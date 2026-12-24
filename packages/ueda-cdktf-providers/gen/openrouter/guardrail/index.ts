@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,163 +10,169 @@ export interface GuardrailConfig extends cdktf.TerraformMetaArguments {
   /**
   * Whether requests may use provisional providers, whose security practices have not been reviewed by OpenRouter. false excludes them. true and null never override an account that excludes them. Inherits the account setting when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#allow_provisional_providers Guardrail#allow_provisional_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#allow_provisional_providers Guardrail#allow_provisional_providers}
   */
   readonly allowProvisionalProviders?: boolean | cdktf.IResolvable;
   /**
   * Whether ZDR-only requests to google/* models may also use Safety Retention endpoints, which may retain prompts and responses from any request, only to prevent abuse, and do not use them for training. false allows only ZDR endpoints. A guardrail can only be more restrictive than the account setting. Inherits the account setting when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#allow_safety_retention_google Guardrail#allow_safety_retention_google}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#allow_safety_retention_google Guardrail#allow_safety_retention_google}
   */
   readonly allowSafetyRetentionGoogle?: boolean | cdktf.IResolvable;
   /**
   * Whether ZDR-only requests to openai/* models may also use Safety Retention endpoints, which may retain prompts and responses from any request, only to prevent abuse, and do not use them for training. false allows only ZDR endpoints. Applies only while OpenAI ZDR is on for the account or this guardrail; otherwise allow_safety_retention_other applies. Follows allow_safety_retention_other when null; on update, null clears a saved choice and omitting the field leaves it unchanged. While the account enforces ZDR for OpenAI or for other models, a guardrail can only be more restrictive than that account setting.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#allow_safety_retention_openai Guardrail#allow_safety_retention_openai}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#allow_safety_retention_openai Guardrail#allow_safety_retention_openai}
   */
   readonly allowSafetyRetentionOpenai?: boolean | cdktf.IResolvable;
   /**
   * Whether ZDR-only requests to models outside the named providers (for example open-weight models on Vertex) may also use Safety Retention endpoints, which may retain prompts and responses from any request, only to prevent abuse, and do not use them for training. false allows only ZDR endpoints. A guardrail can only be more restrictive than the account setting. Inherits the account setting when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#allow_safety_retention_other Guardrail#allow_safety_retention_other}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#allow_safety_retention_other Guardrail#allow_safety_retention_other}
   */
   readonly allowSafetyRetentionOther?: boolean | cdktf.IResolvable;
   /**
   * Data regions through which requests governed by this guardrail must arrive. `global` is https://openrouter.ai, `europe` is https://eu.openrouter.ai, and `us` is https://us.openrouter.ai. Requests arriving through any other region are rejected. `null` leaves the ingress region unrestricted. When several guardrails apply (workspace default, member, API key), the effective regions are the intersection of every non-null value. An empty array is rejected.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#allowed_data_regions Guardrail#allowed_data_regions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#allowed_data_regions Guardrail#allowed_data_regions}
   */
   readonly allowedDataRegions?: string[];
   /**
   * Array of model identifiers (slug or canonical_slug accepted)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#allowed_models Guardrail#allowed_models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#allowed_models Guardrail#allowed_models}
   */
   readonly allowedModels?: string[];
   /**
   * List of allowed provider IDs
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#allowed_providers Guardrail#allowed_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#allowed_providers Guardrail#allowed_providers}
   */
   readonly allowedProviders?: string[];
   /**
   * Builtin content filters to apply. Every builtin slug supports "block", "redact", and the detect-only "flag" action.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#content_filter_builtins Guardrail#content_filter_builtins}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#content_filter_builtins Guardrail#content_filter_builtins}
   */
   readonly contentFilterBuiltins?: GuardrailContentFilterBuiltins[] | cdktf.IResolvable;
   /**
   * Custom regex content filters to apply to request messages
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#content_filters Guardrail#content_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#content_filters Guardrail#content_filters}
   */
   readonly contentFilters?: GuardrailContentFilters[] | cdktf.IResolvable;
   /**
   * Description of the guardrail
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#description Guardrail#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#description Guardrail#description}
   */
   readonly description?: string;
   /**
   * Whether this guardrail allows free endpoints that publish prompts.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enable_free_model_publication Guardrail#enable_free_model_publication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enable_free_model_publication Guardrail#enable_free_model_publication}
   */
   readonly enableFreeModelPublication?: boolean | cdktf.IResolvable;
   /**
   * Whether this guardrail allows free endpoints that train on request data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enable_free_model_training Guardrail#enable_free_model_training}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enable_free_model_training Guardrail#enable_free_model_training}
   */
   readonly enableFreeModelTraining?: boolean | cdktf.IResolvable;
   /**
   * Whether this guardrail allows paid endpoints that train on request data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enable_paid_model_training Guardrail#enable_paid_model_training}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enable_paid_model_training Guardrail#enable_paid_model_training}
   */
   readonly enablePaidModelTraining?: boolean | cdktf.IResolvable;
   /**
   * Whether coding harnesses list only their vendor's own models: Codex lists OpenAI models and Claude Code and Claude Desktop list Anthropic models. Affects only the model list those harnesses request from GET /models; a model the client names directly is still routed. Any true across the workspace default, member, and API key guardrails applies.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enforce_first_party_harness_models Guardrail#enforce_first_party_harness_models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_first_party_harness_models Guardrail#enforce_first_party_harness_models}
   */
   readonly enforceFirstPartyHarnessModels?: boolean | cdktf.IResolvable;
   /**
+  * Route every model only to ZDR endpoints whose provider has independently verified zero data retention. Safety Retention endpoints still follow the allow_safety_retention_* choices. Null or false inherits the account setting; a guardrail can only tighten it.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_verified_zdr Guardrail#enforce_verified_zdr}
+  */
+  readonly enforceVerifiedZdr?: boolean | cdktf.IResolvable;
+  /**
   * Deprecated. Use enforce_zdr_anthropic, enforce_zdr_openai, enforce_zdr_google, enforce_zdr_xai, and enforce_zdr_other instead. When provided, its value is copied into any of those per-provider fields that are not explicitly specified on the request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enforce_zdr Guardrail#enforce_zdr}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_zdr Guardrail#enforce_zdr}
   */
   readonly enforceZdr?: boolean | cdktf.IResolvable;
   /**
   * Whether to enforce zero data retention for Anthropic models. Falls back to enforce_zdr when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enforce_zdr_anthropic Guardrail#enforce_zdr_anthropic}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_zdr_anthropic Guardrail#enforce_zdr_anthropic}
   */
   readonly enforceZdrAnthropic?: boolean | cdktf.IResolvable;
   /**
   * Whether to enforce zero data retention for Google models. Falls back to enforce_zdr when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enforce_zdr_google Guardrail#enforce_zdr_google}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_zdr_google Guardrail#enforce_zdr_google}
   */
   readonly enforceZdrGoogle?: boolean | cdktf.IResolvable;
   /**
   * Whether to enforce zero data retention for OpenAI models. Falls back to enforce_zdr when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enforce_zdr_openai Guardrail#enforce_zdr_openai}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_zdr_openai Guardrail#enforce_zdr_openai}
   */
   readonly enforceZdrOpenai?: boolean | cdktf.IResolvable;
   /**
   * Whether to enforce zero data retention for models that are not from Anthropic, OpenAI, Google, or xAI. Falls back to enforce_zdr when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enforce_zdr_other Guardrail#enforce_zdr_other}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_zdr_other Guardrail#enforce_zdr_other}
   */
   readonly enforceZdrOther?: boolean | cdktf.IResolvable;
   /**
   * Whether to enforce zero data retention for xAI models. Falls back to enforce_zdr when not provided.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#enforce_zdr_xai Guardrail#enforce_zdr_xai}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#enforce_zdr_xai Guardrail#enforce_zdr_xai}
   */
   readonly enforceZdrXai?: boolean | cdktf.IResolvable;
   /**
-  * Array of model identifiers to exclude from routing (slug or canonical_slug accepted)
+  * Array of model identifiers to exclude from routing (slug or canonical_slug accepted). `["all"]` blocks every model; `all` must be the only entry.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#ignored_models Guardrail#ignored_models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#ignored_models Guardrail#ignored_models}
   */
   readonly ignoredModels?: string[];
   /**
   * List of provider IDs to exclude from routing
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#ignored_providers Guardrail#ignored_providers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#ignored_providers Guardrail#ignored_providers}
   */
   readonly ignoredProviders?: string[];
   /**
   * Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend. Defaults to false.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#include_byok_in_budgets Guardrail#include_byok_in_budgets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#include_byok_in_budgets Guardrail#include_byok_in_budgets}
   */
   readonly includeByokInBudgets?: boolean | cdktf.IResolvable;
   /**
   * Spending limit in USD. Must be provided together with `reset_interval`: a request that sets only one of the two is rejected with a 400.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#limit_usd Guardrail#limit_usd}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#limit_usd Guardrail#limit_usd}
   */
   readonly limitUsd?: number;
   /**
   * Name for the new guardrail
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#name Guardrail#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#name Guardrail#name}
   */
   readonly name: string;
   /**
   * Interval at which the limit resets (daily, weekly, monthly). must be one of ["daily", "weekly", "monthly"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#reset_interval Guardrail#reset_interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#reset_interval Guardrail#reset_interval}
   */
   readonly resetInterval?: string;
   /**
   * The workspace to create the guardrail in. When omitted, an organization management key creates the guardrail in the default workspace (a 400 if that default has been deleted, so pass `workspace_id` explicitly) and a workspace-scoped key creates it in its own workspace. A workspace-scoped key gets a 403 for any other workspace. This only places the guardrail in the workspace; the created guardrail enforces nothing for that workspace's traffic until it is assigned to API keys or members. To restrict all traffic in a workspace, update the workspace's default guardrail instead. Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#workspace_id Guardrail#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#workspace_id Guardrail#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -174,25 +180,25 @@ export interface GuardrailContentFilterBuiltins {
   /**
   * Action taken when the builtin filter triggers. Not Null; must be one of ["redact", "block", "flag"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#action Guardrail#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#action Guardrail#action}
   */
   readonly action?: string;
   /**
   * Deprecated: labels are system-assigned and cannot be set by the caller. Accepted for backward compatibility but silently ignored.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#label Guardrail#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#label Guardrail#label}
   */
   readonly label?: string;
   /**
   * Which message roles to scan for prompt injection. Only applies to the regex-prompt-injection builtin. Defaults to all_messages. must be one of ["user_only", "all_messages"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#scan_scope Guardrail#scan_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#scan_scope Guardrail#scan_scope}
   */
   readonly scanScope?: string;
   /**
   * The builtin filter identifier. Not Null; must be one of ["email", "phone", "ssn", "credit-card", "ip-address", "secrets", "person-name", "address", "regex-prompt-injection"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#slug Guardrail#slug}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#slug Guardrail#slug}
   */
   readonly slug?: string;
 }
@@ -397,19 +403,25 @@ export interface GuardrailContentFilters {
   /**
   * Action taken when the pattern matches. Not Null; must be one of ["redact", "block", "flag"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#action Guardrail#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#action Guardrail#action}
   */
   readonly action?: string;
   /**
   * Optional label used in redaction placeholders or error messages
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#label Guardrail#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#label Guardrail#label}
   */
   readonly label?: string;
   /**
+  * Optional name for this pattern, reported in guardrail events as `custom_patterns_detected` so you can tell which pattern matched. The entity type stays `CUSTOM`. Up to 50 letters, numbers, spaces, underscores, hyphens or periods.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#name Guardrail#name}
+  */
+  readonly name?: string;
+  /**
   * A regex pattern to match against request content. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#pattern Guardrail#pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#pattern Guardrail#pattern}
   */
   readonly pattern?: string;
 }
@@ -422,6 +434,7 @@ export function guardrailContentFiltersToTerraform(struct?: GuardrailContentFilt
   return {
     action: cdktf.stringToTerraform(struct!.action),
     label: cdktf.stringToTerraform(struct!.label),
+    name: cdktf.stringToTerraform(struct!.name),
     pattern: cdktf.stringToTerraform(struct!.pattern),
   }
 }
@@ -441,6 +454,12 @@ export function guardrailContentFiltersToHclTerraform(struct?: GuardrailContentF
     },
     label: {
       value: cdktf.stringToHclTerraform(struct!.label),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktf.stringToHclTerraform(struct!.name),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -485,6 +504,10 @@ export class GuardrailContentFiltersOutputReference extends cdktf.ComplexObject 
       hasAnyValues = true;
       internalValueResult.label = this._label;
     }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
     if (this._pattern !== undefined) {
       hasAnyValues = true;
       internalValueResult.pattern = this._pattern;
@@ -498,6 +521,7 @@ export class GuardrailContentFiltersOutputReference extends cdktf.ComplexObject 
       this.resolvableValue = undefined;
       this._action = undefined;
       this._label = undefined;
+      this._name = undefined;
       this._pattern = undefined;
     }
     else if (cdktf.Tokenization.isResolvable(value)) {
@@ -509,6 +533,7 @@ export class GuardrailContentFiltersOutputReference extends cdktf.ComplexObject 
       this.resolvableValue = undefined;
       this._action = value.action;
       this._label = value.label;
+      this._name = value.name;
       this._pattern = value.pattern;
     }
   }
@@ -550,6 +575,22 @@ export class GuardrailContentFiltersOutputReference extends cdktf.ComplexObject 
     return this._label;
   }
 
+  // name - computed: true, optional: true, required: false
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  public resetName() {
+    this._name = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
   // pattern - computed: true, optional: true, required: false
   private _pattern?: string; 
   public get pattern() {
@@ -588,7 +629,7 @@ export class GuardrailContentFiltersList extends cdktf.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail openrouter_guardrail}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail openrouter_guardrail}
 */
 export class Guardrail extends cdktf.TerraformResource {
 
@@ -604,7 +645,7 @@ export class Guardrail extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a Guardrail resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Guardrail to import
-  * @param importFromId The id of the existing Guardrail that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Guardrail that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Guardrail to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -616,7 +657,7 @@ export class Guardrail extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail openrouter_guardrail} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail openrouter_guardrail} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -627,7 +668,7 @@ export class Guardrail extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_guardrail',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
@@ -651,6 +692,7 @@ export class Guardrail extends cdktf.TerraformResource {
     this._enableFreeModelTraining = config.enableFreeModelTraining;
     this._enablePaidModelTraining = config.enablePaidModelTraining;
     this._enforceFirstPartyHarnessModels = config.enforceFirstPartyHarnessModels;
+    this._enforceVerifiedZdr = config.enforceVerifiedZdr;
     this._enforceZdr = config.enforceZdr;
     this._enforceZdrAnthropic = config.enforceZdrAnthropic;
     this._enforceZdrGoogle = config.enforceZdrGoogle;
@@ -899,6 +941,22 @@ export class Guardrail extends cdktf.TerraformResource {
     return this._enforceFirstPartyHarnessModels;
   }
 
+  // enforce_verified_zdr - computed: true, optional: true, required: false
+  private _enforceVerifiedZdr?: boolean | cdktf.IResolvable; 
+  public get enforceVerifiedZdr() {
+    return this.getBooleanAttribute('enforce_verified_zdr');
+  }
+  public set enforceVerifiedZdr(value: boolean | cdktf.IResolvable) {
+    this._enforceVerifiedZdr = value;
+  }
+  public resetEnforceVerifiedZdr() {
+    this._enforceVerifiedZdr = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enforceVerifiedZdrInput() {
+    return this._enforceVerifiedZdr;
+  }
+
   // enforce_zdr - computed: true, optional: true, required: false
   private _enforceZdr?: boolean | cdktf.IResolvable; 
   public get enforceZdr() {
@@ -1134,6 +1192,7 @@ export class Guardrail extends cdktf.TerraformResource {
       enable_free_model_training: cdktf.booleanToTerraform(this._enableFreeModelTraining),
       enable_paid_model_training: cdktf.booleanToTerraform(this._enablePaidModelTraining),
       enforce_first_party_harness_models: cdktf.booleanToTerraform(this._enforceFirstPartyHarnessModels),
+      enforce_verified_zdr: cdktf.booleanToTerraform(this._enforceVerifiedZdr),
       enforce_zdr: cdktf.booleanToTerraform(this._enforceZdr),
       enforce_zdr_anthropic: cdktf.booleanToTerraform(this._enforceZdrAnthropic),
       enforce_zdr_google: cdktf.booleanToTerraform(this._enforceZdrGoogle),
@@ -1232,6 +1291,12 @@ export class Guardrail extends cdktf.TerraformResource {
       },
       enforce_first_party_harness_models: {
         value: cdktf.booleanToHclTerraform(this._enforceFirstPartyHarnessModels),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
+      },
+      enforce_verified_zdr: {
+        value: cdktf.booleanToHclTerraform(this._enforceVerifiedZdr),
         isBlock: false,
         type: "simple",
         storageClassType: "boolean",

@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,71 +10,71 @@ export interface GuardrailPolicyCapacityConfig extends cdktf.TerraformMetaArgume
   /**
   * API key hashes
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#api_key_hashes GuardrailPolicyCapacity#api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#api_key_hashes GuardrailPolicyCapacity#api_key_hashes}
   */
   readonly apiKeyHashes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#config GuardrailPolicyCapacity#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#config GuardrailPolicyCapacity#config}
   */
   readonly config: GuardrailPolicyCapacityConfigA;
   /**
   * Make this the workspace default for its policy type. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#is_workspace_default GuardrailPolicyCapacity#is_workspace_default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#is_workspace_default GuardrailPolicyCapacity#is_workspace_default}
   */
   readonly isWorkspaceDefault?: boolean | cdktf.IResolvable;
   /**
   * Organization member user IDs
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#member_ids GuardrailPolicyCapacity#member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#member_ids GuardrailPolicyCapacity#member_ids}
   */
   readonly memberIds?: string[];
   /**
   * When creating a new workspace default, also move the replaced default policy's explicit member and API key assignments onto this policy. Defaults to `false`. Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#move_existing_assignments GuardrailPolicyCapacity#move_existing_assignments}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#move_existing_assignments GuardrailPolicyCapacity#move_existing_assignments}
   */
   readonly moveExistingAssignments?: boolean | cdktf.IResolvable;
   /**
   * Policy name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#name GuardrailPolicyCapacity#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#name GuardrailPolicyCapacity#name}
   */
   readonly name: string;
   /**
   * API keys that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#opted_out_api_key_hashes GuardrailPolicyCapacity#opted_out_api_key_hashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#opted_out_api_key_hashes GuardrailPolicyCapacity#opted_out_api_key_hashes}
   */
   readonly optedOutApiKeyHashes?: string[];
   /**
   * Members that should not inherit the policy when it is the workspace default
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#opted_out_member_ids GuardrailPolicyCapacity#opted_out_member_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#opted_out_member_ids GuardrailPolicyCapacity#opted_out_member_ids}
   */
   readonly optedOutMemberIds?: string[];
   /**
   * must be "rate_limit"; Requires replacement if changed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#policy_type GuardrailPolicyCapacity#policy_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#policy_type GuardrailPolicyCapacity#policy_type}
   */
   readonly policyType: string;
   /**
-  * Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
+  * Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#workspace_id GuardrailPolicyCapacity#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#workspace_id GuardrailPolicyCapacity#workspace_id}
   */
-  readonly workspaceId: string;
+  readonly workspaceId?: string;
 }
 export interface GuardrailPolicyCapacityConfigLimitsModels {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#array_of_str GuardrailPolicyCapacity#array_of_str}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#array_of_str GuardrailPolicyCapacity#array_of_str}
   */
   readonly arrayOfStr?: string[];
   /**
   * Apply this limit to every model. must be "all"
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#models_enum GuardrailPolicyCapacity#models_enum}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#models_enum GuardrailPolicyCapacity#models_enum}
   */
   readonly modelsEnum?: string;
 }
@@ -199,19 +199,19 @@ export interface GuardrailPolicyCapacityConfigLimits {
   /**
   * Bucket capacity and per-minute refill rate. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#limit GuardrailPolicyCapacity#limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#limit GuardrailPolicyCapacity#limit}
   */
   readonly limit?: number;
   /**
   * Either `"all"` to cover every model or a non-empty list of exact model slugs. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#models GuardrailPolicyCapacity#models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#models GuardrailPolicyCapacity#models}
   */
   readonly models?: GuardrailPolicyCapacityConfigLimitsModels;
   /**
   * Rate-limit unit: per-minute tokens (`tokens`) or requests (`requests`). Not Null; must be one of ["tokens", "requests"]
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#unit GuardrailPolicyCapacity#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#unit GuardrailPolicyCapacity#unit}
   */
   readonly unit?: string;
 }
@@ -387,13 +387,13 @@ export interface GuardrailPolicyCapacityConfigA {
   /**
   * Distinct dimensions defining each rate-limit bucket. Must include `member` or `api_key` and end with `model`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#bucket_by GuardrailPolicyCapacity#bucket_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#bucket_by GuardrailPolicyCapacity#bucket_by}
   */
   readonly bucketBy: string[];
   /**
   * One or more per-minute token or request limits (up to 200 entries and 200 listed models total).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#limits GuardrailPolicyCapacity#limits}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#limits GuardrailPolicyCapacity#limits}
   */
   readonly limits: GuardrailPolicyCapacityConfigLimits[] | cdktf.IResolvable;
 }
@@ -510,7 +510,7 @@ export class GuardrailPolicyCapacityConfigAOutputReference extends cdktf.Complex
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity openrouter_guardrail_policy_capacity}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity openrouter_guardrail_policy_capacity}
 */
 export class GuardrailPolicyCapacity extends cdktf.TerraformResource {
 
@@ -526,7 +526,7 @@ export class GuardrailPolicyCapacity extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a GuardrailPolicyCapacity resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuardrailPolicyCapacity to import
-  * @param importFromId The id of the existing GuardrailPolicyCapacity that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuardrailPolicyCapacity that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuardrailPolicyCapacity to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -538,7 +538,7 @@ export class GuardrailPolicyCapacity extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/resources/guardrail_policy_capacity openrouter_guardrail_policy_capacity} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/guardrail_policy_capacity openrouter_guardrail_policy_capacity} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -549,7 +549,7 @@ export class GuardrailPolicyCapacity extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_guardrail_policy_capacity',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
@@ -735,13 +735,16 @@ export class GuardrailPolicyCapacity extends cdktf.TerraformResource {
     return this.getStringAttribute('updated_at');
   }
 
-  // workspace_id - computed: false, optional: false, required: true
+  // workspace_id - computed: false, optional: true, required: false
   private _workspaceId?: string; 
   public get workspaceId() {
     return this.getStringAttribute('workspace_id');
   }
   public set workspaceId(value: string) {
     this._workspaceId = value;
+  }
+  public resetWorkspaceId() {
+    this._workspaceId = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get workspaceIdInput() {

@@ -59,6 +59,7 @@
       };
       environment = {
         shells = [ pkgs.bash ];
+        appleDeveloperTools.block = true;
       };
       programs = {
         bash.enable = true;

@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignment
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignment
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -8,13 +8,13 @@ import * as cdktf from 'cdktf';
 
 export interface DataOpenrouterGuardrailPolicyScimGroupAssignmentConfig extends cdktf.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignment#mapping_id DataOpenrouterGuardrailPolicyScimGroupAssignment#mapping_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignment#mapping_id DataOpenrouterGuardrailPolicyScimGroupAssignment#mapping_id}
   */
   readonly mappingId: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment}
 */
 export class DataOpenrouterGuardrailPolicyScimGroupAssignment extends cdktf.TerraformDataSource {
 
@@ -30,7 +30,7 @@ export class DataOpenrouterGuardrailPolicyScimGroupAssignment extends cdktf.Terr
   * Generates CDKTF code for importing a DataOpenrouterGuardrailPolicyScimGroupAssignment resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterGuardrailPolicyScimGroupAssignment to import
-  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyScimGroupAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignment#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterGuardrailPolicyScimGroupAssignment that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignment#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterGuardrailPolicyScimGroupAssignment to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -42,7 +42,7 @@ export class DataOpenrouterGuardrailPolicyScimGroupAssignment extends cdktf.Terr
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.418/docs/data-sources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/guardrail_policy_scim_group_assignment openrouter_guardrail_policy_scim_group_assignment} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -53,7 +53,7 @@ export class DataOpenrouterGuardrailPolicyScimGroupAssignment extends cdktf.Terr
       terraformResourceType: 'openrouter_guardrail_policy_scim_group_assignment',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.418'
+        providerVersion: '0.3.511'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
