@@ -7,12 +7,39 @@
   lib,
   uedaTerraformProviders,
   package-lock2nix,
+  node-gyp,
+  nodejs_22,
+  python3,
+  linkFarm,
 }:
 
 let
+  inherit (stdenv.hostPlatform) system;
   final = package-lock2nix.mkNpmModule {
     src = ./.;
     passthru = { inherit gen; };
+    npmOverrides = final: prev: {
+      # node-pty-prebuilt-multiarch ships no prebuilt binary for aarch64-linux,
+      # so build it from source there.
+      "node_modules/@cdktf/node-pty-prebuilt-multiarch" =
+        prev."node_modules/@cdktf/node-pty-prebuilt-multiarch".overrideAttrs
+          (
+            self:
+            lib.optionalAttrs (system == "aarch64-linux") {
+              nativeBuildInputs = self.nativeBuildInputs ++ [
+                (node-gyp.override { nodejs = nodejs_22; })
+                python3
+              ];
+              NODE_PATH = linkFarm "node-pty-node-path" { nan = final."node_modules/nan"; };
+              dontBuild = false;
+              buildPhase = ''
+                runHook preBuild
+                node-gyp rebuild
+                runHook postBuild
+              '';
+            }
+          );
+    };
   };
   # Minimal cdktf.json used for geneting the bindings.
   cdktfJson = writeTextFile {
