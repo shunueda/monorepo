@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rules
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rules
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,7 +10,7 @@ export interface DataOpenrouterShadowRulesConfig extends cdktf.TerraformMetaArgu
   /**
   * Workspace UUID.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rules#workspace_id DataOpenrouterShadowRules#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rules#workspace_id DataOpenrouterShadowRules#workspace_id}
   */
   readonly workspaceId: string;
 }
@@ -136,7 +136,7 @@ export class DataOpenrouterShadowRulesRulesList extends cdktf.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rules openrouter_shadow_rules}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rules openrouter_shadow_rules}
 */
 export class DataOpenrouterShadowRules extends cdktf.TerraformDataSource {
 
@@ -152,7 +152,7 @@ export class DataOpenrouterShadowRules extends cdktf.TerraformDataSource {
   * Generates CDKTF code for importing a DataOpenrouterShadowRules resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterShadowRules to import
-  * @param importFromId The id of the existing DataOpenrouterShadowRules that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rules#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterShadowRules that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rules#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterShadowRules to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -164,7 +164,7 @@ export class DataOpenrouterShadowRules extends cdktf.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rules openrouter_shadow_rules} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rules openrouter_shadow_rules} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -175,7 +175,7 @@ export class DataOpenrouterShadowRules extends cdktf.TerraformDataSource {
       terraformResourceType: 'openrouter_shadow_rules',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

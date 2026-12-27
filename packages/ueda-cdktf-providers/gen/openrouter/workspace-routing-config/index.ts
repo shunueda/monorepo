@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,25 +10,25 @@ export interface WorkspaceRoutingConfigConfig extends cdktf.TerraformMetaArgumen
   /**
   * OpenRouter uses this ordered list when the model has no list of its own. Set `provider` and `type` for one route. Set `split` for a traffic split. A split needs at least two members. Their shares must total 100. Each list can contain up to eight routes. Each split member counts as one route.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#default WorkspaceRoutingConfig#default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#default WorkspaceRoutingConfig#default}
   */
   readonly default?: WorkspaceRoutingConfigDefault[] | cdktf.IResolvable;
   /**
   * Lists by model permaslug, the model's permanent API identifier. Each model has an `entries` list. Use the same entry format and limits as `default`. When `models` changes, Terraform replaces the map.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#models WorkspaceRoutingConfig#models}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#models WorkspaceRoutingConfig#models}
   */
   readonly models?: { [key: string]: WorkspaceRoutingConfigModels } | cdktf.IResolvable;
   /**
   * Rules for routing options that clients send with a request, such as `provider.order`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#request_overrides WorkspaceRoutingConfig#request_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#request_overrides WorkspaceRoutingConfig#request_overrides}
   */
   readonly requestOverrides?: WorkspaceRoutingConfigRequestOverrides;
   /**
   * Workspace UUID in lowercase with hyphens. If you change the UUID, Terraform replaces the resource.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#workspace_id WorkspaceRoutingConfig#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#workspace_id WorkspaceRoutingConfig#workspace_id}
   */
   readonly workspaceId: string;
 }
@@ -36,19 +36,19 @@ export interface WorkspaceRoutingConfigDefaultSplit {
   /**
   * Provider slug.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
   */
   readonly provider: string;
   /**
   * Percentage of traffic to send to this member. Use an integer from 1 to 99.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#share WorkspaceRoutingConfig#share}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#share WorkspaceRoutingConfig#share}
   */
   readonly share: number;
   /**
   * Route type: `public`, `byok`, or `onprem`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
   */
   readonly type: string;
 }
@@ -215,19 +215,19 @@ export interface WorkspaceRoutingConfigDefault {
   /**
   * Provider slug for a single route.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
   */
   readonly provider?: string;
   /**
   * Traffic split members in order.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#split WorkspaceRoutingConfig#split}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#split WorkspaceRoutingConfig#split}
   */
   readonly split?: WorkspaceRoutingConfigDefaultSplit[] | cdktf.IResolvable;
   /**
   * Route type for a single route: `public`, `byok`, or `onprem`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
   */
   readonly type?: string;
 }
@@ -403,19 +403,19 @@ export interface WorkspaceRoutingConfigModelsEntriesSplit {
   /**
   * Provider slug.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
   */
   readonly provider: string;
   /**
   * Percentage of traffic to send to this member. Use an integer from 1 to 99.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#share WorkspaceRoutingConfig#share}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#share WorkspaceRoutingConfig#share}
   */
   readonly share: number;
   /**
   * Route type: `public`, `byok`, or `onprem`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
   */
   readonly type: string;
 }
@@ -582,19 +582,19 @@ export interface WorkspaceRoutingConfigModelsEntries {
   /**
   * Provider slug for a single route.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#provider WorkspaceRoutingConfig#provider}
   */
   readonly provider?: string;
   /**
   * Traffic split members in order.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#split WorkspaceRoutingConfig#split}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#split WorkspaceRoutingConfig#split}
   */
   readonly split?: WorkspaceRoutingConfigModelsEntriesSplit[] | cdktf.IResolvable;
   /**
   * Route type for a single route: `public`, `byok`, or `onprem`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#type WorkspaceRoutingConfig#type}
   */
   readonly type?: string;
 }
@@ -770,7 +770,7 @@ export interface WorkspaceRoutingConfigModels {
   /**
   * Ordered provider list for the model.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#entries WorkspaceRoutingConfig#entries}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#entries WorkspaceRoutingConfig#entries}
   */
   readonly entries: WorkspaceRoutingConfigModelsEntries[] | cdktf.IResolvable;
 }
@@ -1093,13 +1093,13 @@ export interface WorkspaceRoutingConfigRequestOverrides {
   /**
   * Action for a routing field that has no rule in `fields`. Use `ignore` or `reject`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#default_action WorkspaceRoutingConfig#default_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#default_action WorkspaceRoutingConfig#default_action}
   */
   readonly defaultAction: string;
   /**
   * Action for each named routing field. Use `allow`, `ignore`, or `reject`. Use an empty map to apply `default_action` to every field.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#fields WorkspaceRoutingConfig#fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#fields WorkspaceRoutingConfig#fields}
   */
   readonly fields: { [key: string]: string };
 }
@@ -1216,7 +1216,7 @@ export class WorkspaceRoutingConfigRequestOverridesOutputReference extends cdktf
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config openrouter_workspace_routing_config}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config openrouter_workspace_routing_config}
 */
 export class WorkspaceRoutingConfig extends cdktf.TerraformResource {
 
@@ -1232,7 +1232,7 @@ export class WorkspaceRoutingConfig extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a WorkspaceRoutingConfig resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the WorkspaceRoutingConfig to import
-  * @param importFromId The id of the existing WorkspaceRoutingConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing WorkspaceRoutingConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the WorkspaceRoutingConfig to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -1244,7 +1244,7 @@ export class WorkspaceRoutingConfig extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_routing_config openrouter_workspace_routing_config} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_routing_config openrouter_workspace_routing_config} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1255,7 +1255,7 @@ export class WorkspaceRoutingConfig extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_workspace_routing_config',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

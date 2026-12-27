@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rule_targets
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rule_targets
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,13 +10,13 @@ export interface DataOpenrouterShadowRuleTargetsConfig extends cdktf.TerraformMe
   /**
   * Exact model variant permaslug.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rule_targets#model DataOpenrouterShadowRuleTargets#model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rule_targets#model DataOpenrouterShadowRuleTargets#model}
   */
   readonly model?: string;
   /**
   * Workspace UUID.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rule_targets#workspace_id DataOpenrouterShadowRuleTargets#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rule_targets#workspace_id DataOpenrouterShadowRuleTargets#workspace_id}
   */
   readonly workspaceId: string;
 }
@@ -222,7 +222,7 @@ export class DataOpenrouterShadowRuleTargetsEndpointsList extends cdktf.ComplexL
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rule_targets openrouter_shadow_rule_targets}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rule_targets openrouter_shadow_rule_targets}
 */
 export class DataOpenrouterShadowRuleTargets extends cdktf.TerraformDataSource {
 
@@ -238,7 +238,7 @@ export class DataOpenrouterShadowRuleTargets extends cdktf.TerraformDataSource {
   * Generates CDKTF code for importing a DataOpenrouterShadowRuleTargets resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterShadowRuleTargets to import
-  * @param importFromId The id of the existing DataOpenrouterShadowRuleTargets that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rule_targets#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterShadowRuleTargets that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rule_targets#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterShadowRuleTargets to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -250,7 +250,7 @@ export class DataOpenrouterShadowRuleTargets extends cdktf.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/shadow_rule_targets openrouter_shadow_rule_targets} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/shadow_rule_targets openrouter_shadow_rule_targets} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -261,7 +261,7 @@ export class DataOpenrouterShadowRuleTargets extends cdktf.TerraformDataSource {
       terraformResourceType: 'openrouter_shadow_rule_targets',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

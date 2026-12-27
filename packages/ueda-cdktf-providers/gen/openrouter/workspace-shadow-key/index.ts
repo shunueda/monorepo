@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_shadow_key
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_shadow_key
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,19 +10,19 @@ export interface WorkspaceShadowKeyConfig extends cdktf.TerraformMetaArguments {
   /**
   * The `hash` of a live API key owned by this workspace. Never pass the key secret.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_shadow_key#key_hash WorkspaceShadowKey#key_hash}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_shadow_key#key_hash WorkspaceShadowKey#key_hash}
   */
   readonly keyHash: string;
   /**
   * Workspace UUID. Changing it replaces the assignment. If the destination is known during planning, Terraform checks that it exists and has no shadow key before removing the current assignment.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_shadow_key#workspace_id WorkspaceShadowKey#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_shadow_key#workspace_id WorkspaceShadowKey#workspace_id}
   */
   readonly workspaceId: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_shadow_key openrouter_workspace_shadow_key}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_shadow_key openrouter_workspace_shadow_key}
 */
 export class WorkspaceShadowKey extends cdktf.TerraformResource {
 
@@ -38,7 +38,7 @@ export class WorkspaceShadowKey extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a WorkspaceShadowKey resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the WorkspaceShadowKey to import
-  * @param importFromId The id of the existing WorkspaceShadowKey that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_shadow_key#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing WorkspaceShadowKey that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_shadow_key#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the WorkspaceShadowKey to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -50,7 +50,7 @@ export class WorkspaceShadowKey extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/workspace_shadow_key openrouter_workspace_shadow_key} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/workspace_shadow_key openrouter_workspace_shadow_key} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -61,7 +61,7 @@ export class WorkspaceShadowKey extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_workspace_shadow_key',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspaces
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -250,7 +250,7 @@ export class DataOpenrouterWorkspacesDataList extends cdktf.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces openrouter_workspaces}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspaces openrouter_workspaces}
 */
 export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
 
@@ -266,7 +266,7 @@ export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
   * Generates CDKTF code for importing a DataOpenrouterWorkspaces resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterWorkspaces to import
-  * @param importFromId The id of the existing DataOpenrouterWorkspaces that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterWorkspaces that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspaces#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterWorkspaces to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -278,7 +278,7 @@ export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspaces openrouter_workspaces} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspaces openrouter_workspaces} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -289,7 +289,7 @@ export class DataOpenrouterWorkspaces extends cdktf.TerraformDataSource {
       terraformResourceType: 'openrouter_workspaces',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspace_routing_config
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspace_routing_config
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,7 +10,7 @@ export interface DataOpenrouterWorkspaceRoutingConfigConfig extends cdktf.Terraf
   /**
   * Workspace UUID or slug. Use the UUID if the slug can change.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspace_routing_config#workspace_id DataOpenrouterWorkspaceRoutingConfig#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspace_routing_config#workspace_id DataOpenrouterWorkspaceRoutingConfig#workspace_id}
   */
   readonly workspaceId: string;
 }
@@ -702,7 +702,7 @@ export class DataOpenrouterWorkspaceRoutingConfigRequestOverridesOutputReference
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspace_routing_config openrouter_workspace_routing_config}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspace_routing_config openrouter_workspace_routing_config}
 */
 export class DataOpenrouterWorkspaceRoutingConfig extends cdktf.TerraformDataSource {
 
@@ -718,7 +718,7 @@ export class DataOpenrouterWorkspaceRoutingConfig extends cdktf.TerraformDataSou
   * Generates CDKTF code for importing a DataOpenrouterWorkspaceRoutingConfig resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataOpenrouterWorkspaceRoutingConfig to import
-  * @param importFromId The id of the existing DataOpenrouterWorkspaceRoutingConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspace_routing_config#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataOpenrouterWorkspaceRoutingConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspace_routing_config#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataOpenrouterWorkspaceRoutingConfig to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -730,7 +730,7 @@ export class DataOpenrouterWorkspaceRoutingConfig extends cdktf.TerraformDataSou
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/data-sources/workspace_routing_config openrouter_workspace_routing_config} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/data-sources/workspace_routing_config openrouter_workspace_routing_config} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -741,7 +741,7 @@ export class DataOpenrouterWorkspaceRoutingConfig extends cdktf.TerraformDataSou
       terraformResourceType: 'openrouter_workspace_routing_config',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

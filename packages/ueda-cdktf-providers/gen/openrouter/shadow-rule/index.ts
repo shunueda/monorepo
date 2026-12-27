@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,49 +10,49 @@ export interface ShadowRuleConfig extends cdktf.TerraformMetaArguments {
   /**
   * Whether to copy traffic. Defaults to true.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#enabled ShadowRule#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#enabled ShadowRule#enabled}
   */
   readonly enabled?: boolean | cdktf.IResolvable;
   /**
   * Percentage of matching traffic to copy (1–100). Omit to copy all matching traffic.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#sample_percent ShadowRule#sample_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#sample_percent ShadowRule#sample_percent}
   */
   readonly samplePercent?: number;
   /**
   * Exact model variant permaslug to match. Changing it replaces the rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#source_model ShadowRule#source_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#source_model ShadowRule#source_model}
   */
   readonly sourceModel: string;
   /**
   * Public UUID of a BYOK credential, not the secret.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#target_byok_key_id ShadowRule#target_byok_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#target_byok_key_id ShadowRule#target_byok_key_id}
   */
   readonly targetByokKeyId?: string;
   /**
   * Endpoint UUID. Set exactly one of `target_endpoint_id` and `target_byok_key_id`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#target_endpoint_id ShadowRule#target_endpoint_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#target_endpoint_id ShadowRule#target_endpoint_id}
   */
   readonly targetEndpointId?: string;
   /**
   * Model variant permaslug to run. Omit to use the source model.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#target_model ShadowRule#target_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#target_model ShadowRule#target_model}
   */
   readonly targetModel?: string;
   /**
   * Workspace UUID. Changing it replaces the rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#workspace_id ShadowRule#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#workspace_id ShadowRule#workspace_id}
   */
   readonly workspaceId: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule openrouter_shadow_rule}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule openrouter_shadow_rule}
 */
 export class ShadowRule extends cdktf.TerraformResource {
 
@@ -68,7 +68,7 @@ export class ShadowRule extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a ShadowRule resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ShadowRule to import
-  * @param importFromId The id of the existing ShadowRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ShadowRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ShadowRule to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -80,7 +80,7 @@ export class ShadowRule extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/shadow_rule openrouter_shadow_rule} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/shadow_rule openrouter_shadow_rule} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -91,7 +91,7 @@ export class ShadowRule extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_shadow_rule',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,

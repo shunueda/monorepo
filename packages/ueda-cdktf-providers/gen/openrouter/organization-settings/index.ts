@@ -1,4 +1,4 @@
-// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings
+// https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -10,13 +10,13 @@ export interface OrganizationSettingsConfig extends cdktf.TerraformMetaArguments
   /**
   * Rules for the tags on every API key in the organization. Each workspace's own rules apply on top. Present only when the management key can view organization settings. Replaced as a whole: send every field. A policy that some workspace could not meet returns 400.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings#api_key_tag_policy OrganizationSettings#api_key_tag_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings#api_key_tag_policy OrganizationSettings#api_key_tag_policy}
   */
   readonly apiKeyTagPolicy?: OrganizationSettingsApiKeyTagPolicy;
   /**
   * When true, the signed-in dashboard lists only the models the organization can use. `GET /api/v1/models` called with an API key always returns only the models that key can use, whatever this setting says; anonymous requests receive the public catalog.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings#is_filtered_model_catalog_enabled OrganizationSettings#is_filtered_model_catalog_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings#is_filtered_model_catalog_enabled OrganizationSettings#is_filtered_model_catalog_enabled}
   */
   readonly isFilteredModelCatalogEnabled?: boolean | cdktf.IResolvable;
 }
@@ -24,19 +24,19 @@ export interface OrganizationSettingsApiKeyTagPolicy {
   /**
   * When true, members may tag API keys only with tag keys that already exist: those defined in `/api/v1/api-key-tags` and those already set on one of the organization's API keys. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings#is_admin_defined_keys_only OrganizationSettings#is_admin_defined_keys_only}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings#is_admin_defined_keys_only OrganizationSettings#is_admin_defined_keys_only}
   */
   readonly isAdminDefinedKeysOnly?: boolean | cdktf.IResolvable;
   /**
   * When true, every new API key must carry at least one tag, plus each key in `required_tag_keys`. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings#is_tags_required_on_new_keys OrganizationSettings#is_tags_required_on_new_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings#is_tags_required_on_new_keys OrganizationSettings#is_tags_required_on_new_keys}
   */
   readonly isTagsRequiredOnNewKeys?: boolean | cdktf.IResolvable;
   /**
   * Tag keys every new API key must carry with a non-empty value, lowercased; a tag with the key but no value does not count. Applies only while `is_tags_required_on_new_keys` is true. At most 5, including the organization's own required keys. Not Null
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings#required_tag_keys OrganizationSettings#required_tag_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings#required_tag_keys OrganizationSettings#required_tag_keys}
   */
   readonly requiredTagKeys?: string[];
 }
@@ -188,7 +188,7 @@ export class OrganizationSettingsApiKeyTagPolicyOutputReference extends cdktf.Co
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings openrouter_organization_settings}
+* Represents a {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings openrouter_organization_settings}
 */
 export class OrganizationSettings extends cdktf.TerraformResource {
 
@@ -204,7 +204,7 @@ export class OrganizationSettings extends cdktf.TerraformResource {
   * Generates CDKTF code for importing a OrganizationSettings resource upon running "cdktf plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OrganizationSettings to import
-  * @param importFromId The id of the existing OrganizationSettings that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OrganizationSettings that should be imported. Refer to the {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OrganizationSettings to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktf.TerraformProvider) {
@@ -216,7 +216,7 @@ export class OrganizationSettings extends cdktf.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.511/docs/resources/organization_settings openrouter_organization_settings} Resource
+  * Create a new {@link https://registry.terraform.io/providers/openrouterteam/openrouter/0.3.519/docs/resources/organization_settings openrouter_organization_settings} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -227,7 +227,7 @@ export class OrganizationSettings extends cdktf.TerraformResource {
       terraformResourceType: 'openrouter_organization_settings',
       terraformGeneratorMetadata: {
         providerName: 'openrouter',
-        providerVersion: '0.3.511'
+        providerVersion: '0.3.519'
       },
       provider: config.provider,
       dependsOn: config.dependsOn,
